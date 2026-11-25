@@ -119,6 +119,7 @@ async function runNode(id) {
   await solve(id.endsWith("-l1"));
   check(w.__hg.S.nodes[id], "단계 완료가 저장되지 않음: " + id);
   if (id.endsWith("-l1")) check(d.querySelector("#ls-in .miss-list .miss-item"), "결과 화면에 틀린 단어 목록이 없음: " + id);
+  if (id.endsWith("-l1")) check(d.querySelector("#ls-in .key-word .kw-txt .en")?.textContent, "결과 화면에 '오늘 꼭 기억할 단어'가 없음: " + id);
   click($("#ls-main"), "결과 화면 계속");
   await sleep(3);
   check($("#lesson").hidden, "레슨 화면이 닫히지 않음: " + id);
@@ -220,5 +221,5 @@ if (problems.length) {
   problems.forEach(p => console.log(" - " + p));
   process.exit(1);
 }
-console.log("앱 점검 통과: 지도, 기본 단원 5단계, 매일 단원, 복습, 오늘의 표현, 회화 줄 강조, 탭 4개");
+console.log("앱 점검 통과: 지도, 기본 단원 5단계, 매일 단원, 복습, 오늘의 표현, 회화 줄 강조, 꼭 기억할 단어, 탭 4개");
 process.exit(0);

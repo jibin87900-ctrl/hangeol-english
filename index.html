@@ -243,6 +243,15 @@ textarea{resize:none;line-height:1.45}
 .rstat span{background:var(--c);color:#fff;font-size:12px;font-weight:900;letter-spacing:.06em;padding:4px 0}
 .rstat b{font-size:22px;font-weight:900;color:var(--c);padding:10px 0;display:flex;gap:4px;justify-content:center;align-items:center;font-variant-numeric:tabular-nums}
 .rstat b svg{width:20px;height:20px}
+.key-word{width:100%;max-width:420px;text-align:left;background:var(--bg2);border:2px solid var(--sun);border-radius:16px;padding:12px 14px;display:grid;gap:8px}
+.key-word h3{font-size:15px;font-weight:900;color:var(--muted)}
+.kw-row{display:flex;gap:12px;align-items:center}
+.kw-emo{font-size:32px;line-height:1}
+.kw-txt{flex:1;min-width:0}
+.kw-txt .en{font-weight:900;font-size:20px}
+.kw-txt .ko{font-weight:700;color:var(--muted);font-size:14px}
+.kw-ex{font-weight:800;font-size:15px}
+.kw-ex span{display:block;font-weight:600;font-size:13px;color:var(--muted)}
 .miss-list{width:100%;max-width:420px;text-align:left;display:grid;gap:8px}
 .miss-list h3{font-size:15px;font-weight:900;color:var(--muted)}
 .miss-item{display:flex;gap:10px;align-items:center;background:var(--bg2);border:2px solid var(--line);border-radius:14px;padding:8px 12px}
@@ -1075,7 +1084,7 @@ let dlgHideKo = false;
 const PRAISE = ["정답이에요!", "훌륭해요!", "잘했어요!", "완벽해요!", "멋져요!"];
 function startLesson(steps, meta){
   if (!steps.length){ toast("이 단계에 낼 문제가 없어요"); return; }
-  L = {meta: meta || {}, queue: steps.map(s => Object.assign({}, s)), total: steps.length, doneN:0, graded:0, mistakes:0, missed:new Map(), combo:0, t0: Date.now(), phase:"answer", sel:null};
+  L = {meta: meta || {}, queue: steps.map(s => Object.assign({}, s)), total: steps.length, doneN:0, graded:0, mistakes:0, missed:new Map(), missN:new Map(), combo:0, t0: Date.now(), phase:"answer", sel:null};
   try { if (speechSynthesis) speechSynthesis.cancel(); } catch (e) {}
   tone([[1, 0, 0.01, "sine", 0.0001]]);
   $("#lesson").hidden = false; document.body.classList.add("in-lesson");
@@ -1248,7 +1257,7 @@ function check(){
   } else return;
   L.graded++;
   if (st.w) touchWord(st.w, ok);
-  if (st.w && !ok) L.missed.set(st.w.id, st.w);
+  if (st.w && !ok){ L.missed.set(st.w.id, st.w); L.missN.set(st.w.id, (L.missN.get(st.w.id) || 0) + 1); }
   if (ok){ L.combo++; L.doneN++; L.queue.shift(); }
   else {
     L.mistakes++; L.combo = 0; const s2 = L.queue.shift();
@@ -1292,7 +1301,7 @@ function matchTap(side, id, btn){
       }
     } else {
       m.miss = true; SND.bad();
-      const w = st.ws.find(x => x.id === m.l); if (w){ touchWord(w, false); L.missed.set(w.id, w); }
+      const w = st.ws.find(x => x.id === m.l); if (w){ touchWord(w, false); L.missed.set(w.id, w); L.missN.set(w.id, (L.missN.get(w.id) || 0) + 1); }
       [bl, br].forEach(b => { b.classList.remove("sel"); b.classList.add("bad"); });
       setTimeout(() => { [bl, br].forEach(b => b.classList.remove("bad")); }, 450);
       m.l = m.r = null;
@@ -1308,6 +1317,9 @@ function finishLesson(){
   const up = award(xp);
   const acc = L.graded ? Math.round((L.graded - L.mistakes) / L.graded * 100) : 100;
   const sec = Math.round((Date.now() - L.t0) / 1000);
+  // 오늘 꼭 기억할 단어 하나: 이번 레슨에서 가장 많이 틀린 단어 (같으면 먼저 틀린 단어)
+  let key = null, keyN = 0;
+  L.missed.forEach((w, id) => { const n = L.missN.get(id) || 1; if (n > keyN){ key = w; keyN = n; } });
   const title = L.meta.node && L.meta.node.k === "r" ? "단원 완료!" : perfect ? "완벽한 레슨!" : "레슨 완료!";
   $("#ls-bar").style.width = "100%"; $("#ls-combo").innerHTML = "";
   $("#ls-foot").className = "ls-foot"; $("#ls-fb").hidden = true; setSkip(null);
@@ -1319,6 +1331,7 @@ function finishLesson(){
       <div class="rstat" style="--c:var(--blue)"><span>시간</span><b>${IC.clock}${Math.floor(sec / 60)}:${String(sec % 60).padStart(2, "0")}</b></div>
     </div>
     ${up ? `<div class="streak-up">${IC.fire}<span>오늘 목표 달성! 연속 ${S.streak}일째</span></div>` : `<p class="muted" style="font-weight:800">오늘 목표까지 ${Math.max(0, S.settings.goal - S.day.xp)} XP${S.day.goalMet ? " · 목표 달성 완료" : ""}</p>`}
+    ${key ? `<div class="key-word"><h3>오늘 꼭 기억할 단어</h3><div class="kw-row"><span class="kw-emo" aria-hidden="true">${esc(key.emo || "📘")}</span><div class="kw-txt"><p class="en">${esc(key.en)}</p><p class="ko">${esc(key.ko)}</p></div><button class="spk-mini" data-act="say" data-text="${esc(key.en)}" aria-label="듣기">${IC.spk}</button></div>${key.ex ? `<p class="kw-ex">${esc(key.ex)}${key.exKo ? `<span>${esc(key.exKo)}</span>` : ""}</p>` : ""}</div>` : ""}
     ${L.missed.size ? `<div class="miss-list"><h3>틀린 단어 다시 보기</h3>${[...L.missed.values()].map(w => `<div class="miss-item"><button class="spk-mini" data-act="say" data-text="${esc(w.en)}" aria-label="듣기">${IC.spk}</button><div><p class="en">${esc(w.en)}</p><p class="ko">${esc(w.ko)}</p></div></div>`).join("")}</div>` : ""}
   </div>`;
   setMain("계속", true, "green");

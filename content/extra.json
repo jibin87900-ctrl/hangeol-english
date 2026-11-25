@@ -1686,6 +1686,129 @@
           "ko": "고맙습니다. 안녕히 계세요!"
         }
       ]
+    },
+    {
+      "id": "d20261126",
+      "date": "2026-11-26",
+      "name": "옷 가게에서",
+      "roles": {
+        "A": "옷 가게 직원",
+        "B": "나"
+      },
+      "words": [
+        {
+          "en": "smaller",
+          "ko": "더 작은",
+          "ex": "Do you have a smaller one?",
+          "exKo": "더 작은 거 있어요?",
+          "emo": "🔽"
+        },
+        {
+          "en": "pants",
+          "ko": "바지",
+          "ex": "I need new pants for work.",
+          "exKo": "회사에 입고 갈 새 바지가 필요해요.",
+          "emo": "👖"
+        },
+        {
+          "en": "fitting room",
+          "ko": "탈의실",
+          "ex": "The fitting room is over there.",
+          "exKo": "탈의실은 저쪽에 있어요.",
+          "emo": "🚪"
+        },
+        {
+          "en": "loose",
+          "ko": "헐렁한",
+          "ex": "These pants are a little loose.",
+          "exKo": "이 바지는 좀 헐렁해요.",
+          "emo": "↔️"
+        },
+        {
+          "en": "tight",
+          "ko": "꽉 끼는",
+          "ex": "This shirt is too tight.",
+          "exKo": "이 셔츠는 너무 꽉 껴요.",
+          "emo": "🤏"
+        },
+        {
+          "en": "medium",
+          "ko": "중간 사이즈 (M)",
+          "ex": "Do you have this in a medium?",
+          "exKo": "이거 M 사이즈 있어요?",
+          "emo": "🧥"
+        },
+        {
+          "en": "fit",
+          "ko": "(몸에) 맞다",
+          "ex": "These shoes fit well.",
+          "exKo": "이 신발 잘 맞아요.",
+          "emo": "👟"
+        },
+        {
+          "en": "discount",
+          "ko": "할인",
+          "ex": "Is there a discount on this?",
+          "exKo": "이거 할인돼요?",
+          "emo": "🏷️"
+        },
+        {
+          "en": "refund",
+          "ko": "환불",
+          "ex": "Can I get a refund?",
+          "exKo": "환불받을 수 있어요?",
+          "emo": "💵"
+        },
+        {
+          "en": "return",
+          "ko": "반품하다",
+          "ex": "Can I return this later?",
+          "exKo": "이거 나중에 반품할 수 있어요?",
+          "emo": "↩️"
+        }
+      ],
+      "dialog": [
+        {
+          "who": "A",
+          "en": "Hi! Can I help you find anything?",
+          "ko": "안녕하세요! 찾으시는 거 있으세요?"
+        },
+        {
+          "who": "B",
+          "en": "Yes. Can I try this jacket on?",
+          "ko": "네. 이 재킷 입어 봐도 돼요?"
+        },
+        {
+          "who": "A",
+          "en": "Sure. The fitting room is right over there.",
+          "ko": "그럼요. 탈의실은 바로 저쪽이에요."
+        },
+        {
+          "who": "B",
+          "en": "Hmm, it's too tight. Do you have it in a medium?",
+          "ko": "음, 너무 껴요. 이거 M 사이즈 있어요?"
+        },
+        {
+          "who": "A",
+          "en": "Here you go. How does it fit?",
+          "ko": "여기 있어요. 잘 맞으세요?"
+        },
+        {
+          "who": "B",
+          "en": "It fits well. I'll take it.",
+          "ko": "잘 맞아요. 이걸로 할게요."
+        },
+        {
+          "who": "A",
+          "en": "Great. Here's your receipt. You can return it within 30 days.",
+          "ko": "좋아요. 영수증 여기 있어요. 30일 안에 반품하실 수 있어요."
+        },
+        {
+          "who": "B",
+          "en": "Thank you!",
+          "ko": "고맙습니다!"
+        }
+      ]
     }
   ],
   "grammar": [
@@ -2430,6 +2553,59 @@
           "k": "걱정 마요. 오늘 밤에 문자할게요."
         }
       ]
+    },
+    {
+      "date": "2026-11-26",
+      "level": "A2",
+      "t": "too · enough (너무 ~해요, 충분히 ~해요)",
+      "s": "딱 맞지 않을 때 말하기",
+      "b": "<b>too + 형용사</b> = 너무 ~해요 (그래서 곤란해요)<br>It's too big. = 너무 커요.<br><b>형용사 + enough</b> = 충분히 ~해요<br>It's big enough. = 충분히 커요.<br>enough는 형용사 <b>뒤</b>에 와요: enough big (X)<br><b>not ~ enough</b> = 충분히 ~하지 않아요: It's not warm enough. = 별로 안 따뜻해요.",
+      "ex": [
+        [
+          "This shirt is too small for me.",
+          "이 셔츠는 저한테 너무 작아요."
+        ],
+        [
+          "Is this jacket warm enough for winter?",
+          "이 재킷 겨울에 입기에 충분히 따뜻해요?"
+        ],
+        [
+          "These shoes are too expensive.",
+          "이 신발은 너무 비싸요."
+        ]
+      ],
+      "qz": [
+        {
+          "q": "These pants are ___ long. I need a shorter pair.",
+          "o": [
+            "too",
+            "enough",
+            "many"
+          ],
+          "a": 0,
+          "k": "이 바지는 너무 길어요. 더 짧은 게 필요해요."
+        },
+        {
+          "q": "This coat is warm ___ for winter.",
+          "o": [
+            "too",
+            "enough",
+            "very"
+          ],
+          "a": 1,
+          "k": "이 코트는 겨울에 입기에 충분히 따뜻해요."
+        },
+        {
+          "q": "Sorry, I can't wear this. It's ___ tight.",
+          "o": [
+            "enough",
+            "much",
+            "too"
+          ],
+          "a": 2,
+          "k": "죄송해요, 이건 못 입겠어요. 너무 꽉 껴요."
+        }
+      ]
     }
   ],
   "expressions": [
@@ -2782,6 +2958,31 @@
         ],
         "a": 0
       }
+    },
+    {
+      "date": "2026-11-26",
+      "en": "I'm just looking.",
+      "ko": "그냥 구경하는 중이에요.",
+      "note": "가게에서 직원이 '도와드릴까요?' 하고 물을 때, 아직 살 생각이 없으면 이렇게 말해요. 뒤에 thanks를 붙이면 더 부드러워요.",
+      "ex": [
+        [
+          "I'm just looking, thanks.",
+          "그냥 구경하는 중이에요, 고마워요."
+        ],
+        [
+          "No, I'm good. I'm just looking.",
+          "아뇨, 괜찮아요. 그냥 보는 중이에요."
+        ]
+      ],
+      "quiz": {
+        "q": "옷 가게 직원이 'Can I help you?'라고 물었어요. '그냥 구경하는 중이에요'라고 하려면?",
+        "o": [
+          "I'm just seeing.",
+          "I'm just looking.",
+          "I'm only watching."
+        ],
+        "a": 1
+      }
     }
   ],
   "news": [
@@ -2869,6 +3070,11 @@
       "date": "2026-11-18",
       "title": "새 단원 '전화 통화하기'",
       "body": "다시 전화하다, 잠깐 기다리다, 메시지를 남기다처럼 전화로 예약하고 통화할 때 쓰는 말을 배워요. 문법은 그 자리에서 정한 일이나 약속을 말하는 I'll ~(제가 ~할게요)예요."
+    },
+    {
+      "date": "2026-11-26",
+      "title": "새 단원 '옷 가게에서' + 꼭 기억할 단어",
+      "body": "입어 보다, 탈의실, 꽉 끼는, 반품하다처럼 옷을 사고 입어 볼 때 쓰는 말을 배워요. 문법은 '너무 ~해요 / 충분히 ~해요'를 말하는 too · enough예요. 이제 레슨이 끝나면 이번에 가장 많이 틀린 단어 하나를 '오늘 꼭 기억할 단어'로 예문과 함께 보여 드려요."
     }
   ]
 }

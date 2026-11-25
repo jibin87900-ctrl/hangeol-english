@@ -1,5 +1,12 @@
 # 변경 기록
 
+## 2026-11-26
+- 새 단원 '옷 가게에서' (smaller, pants, fitting room, loose, tight, medium, fit, discount, refund, return 10단어 + 옷 가게 직원과 재킷을 입어 보는 대화)
+- 문법 35과 'too · enough (너무 ~해요, 충분히 ~해요)', 오늘의 표현 'I'm just looking.'
+- 레슨 결과 화면에 '오늘 꼭 기억할 단어' 카드 (이번 레슨에서 가장 많이 틀린 단어 하나 + 뜻·예문·듣기, 저장 키 추가 없음) · 점검 항목 추가 · 캐시 v16
+- 다듬기: 최근 3일(마트·공항·전화) 다시 확인, 고칠 곳 없음
+- 리서치: Promova 접근성·집중 설정, Tandem 교정 빈도 설정 (`research/2026-11-26.md`)
+
 ## 2026-11-18
 - 새 단원 '전화 통화하기' (call back, hold on, leave a message, wrong number, hang up, text, voicemail, speak up, phone number, available 10단어 + 치과 접수 직원과의 예약 전화 대화)
 - 문법 34과 'I'll ~ (제가 ~할게요)', 오늘의 표현 'Sorry, I missed your call.'
