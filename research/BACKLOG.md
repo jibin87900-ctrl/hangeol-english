@@ -5,6 +5,7 @@
 ## 후보 (우선순위 순)
 | 아이디어 | 근거·출처 | 크기 | 위험 |
 |---|---|---|---|
+| 말하기 인식 실패(소리 없음) 때 오답과 구분해 '잘 안 들렸어요 · 다시/넘어가기' 안내 | Jumpspeak·Falou 음성 인식 불만 (research/2026-11-27.md) | M | 낮음 |
 | 단어장에 '최근 꼭 기억할 단어' 모아 보기 (결과 화면에 나온 단어, 저장 키 추가) | Tandem 반복 실수 교정 (research/2026-11-26.md) | M | 낮음 |
 | 설정에 '글자 크게' 토글 (저장 키 추가) | Promova 접근성 설정 (research/2026-11-26.md) | M | 낮음 |
 | 단어 카드 예문 아래 '이 단어가 나온 회화 줄' (매일 단원만) | Promova 실생활 쓰임 카드 (research/2026-11-26.md) | M | 낮음 |
@@ -12,7 +13,7 @@
 | 약한 단어 복습에서 최근 연달아 2번 맞힌 단어는 뒤로 (저장 키 추가 없음) | Anki FSRS·SM-2 'Ease Hell' (research/2026-11-13.md) | M | 낮음 |
 | 문법 퀴즈에 '왜 이 답인지' 한 줄 설명 (qz[].why 선택 필드) | Duolingo Explain My Answer (research/2026-11-02.md) | M | 낮음 |
 | 회화 듣기에서 내 역할(B) 문장 가리기 → 떠올린 뒤 탭해서 확인 | Speak 말하기 드릴 (research/2026-10-28.md), Pimsleur 기대 원리 (research/2026-11-04.md), Rosetta Stone Milestone (research/2026-11-05.md), Duolingo Falstaff 통화 (research/2026-11-12.md) | M | 낮음 |
-| 위 'B 문장 가리기'에 막힐 때 '첫 단어 힌트' 버튼 | Duolingo Falstaff 표현 제안 (research/2026-11-12.md) | M | 낮음 |
+| 위 'B 문장 가리기'에 막힐 때 '첫 단어 힌트' 버튼 | Duolingo Falstaff 표현 제안 (research/2026-11-12.md), Jumpspeak 막히면 힌트 (research/2026-11-27.md) | M | 낮음 |
 | 문법 탭에 '문법 카드' 목록 (끝낸 과의 제목·핵심 한 줄·예문 1개, 저장 키 추가 없음) | LingoDeer 지식 카드 (research/2026-11-04.md) | M | 낮음 |
 | 문법 탭에서 끝낸 과 '다시 풀기' (퀴즈 3문제만, 저장 키 추가 없음) | Busuu Grammar Review (research/2026-11-18.md) | M | 낮음 |
 | 문법 퀴즈를 틀린 과를 기억해 문법 탭 위에 '다시 풀어 볼까요?' 카드 (저장 키 추가) | Busuu Mistake Repair (research/2026-11-18.md) | M | 낮음 |
@@ -30,6 +31,8 @@
 | 약한 단어 복습에서 숙련도+마지막 본 날로 '복습할 때가 된 단어' 우선 (저장 키 추가 없음) | Babbel 간격 반복 (research/2026-10-30.md) | M | 낮음 |
 | 단어장에 '복습할 때가 된 단어 N개' 표시 (위 항목 다음) | Babbel 간격 반복 (research/2026-10-30.md) | S | 낮음 |
 | 회화 듣기에서 오늘 단어가 들어간 부분 강조 | Babbel 대화 속 단어 (research/2026-10-30.md), Mango 색깔 맞춤 (research/2026-11-06.md) | M | 낮음 |
+| 말하기 두 번 연속 안 되면 '천천히 듣기' 버튼 강조 | Jumpspeak 힌트 (research/2026-11-27.md) | M | 낮음 |
+| 주 1회 '이번 주 자주 틀린 단어 3개' 요약 카드 (저장 키 추가 없음) | Jumpspeak '실수 요약 없음' 불만 (research/2026-11-27.md) | M | 낮음 |
 | 레슨 안에서 틀린 단어를 끝나기 전에 한 번 더 출제 | Quizlet Learn 재시험 (research/2026-11-02.md), 산타 맞힐 때까지 복습 (research/2026-11-12.md) | M | 중간 |
 | 대화 전체 듣기 뒤 내용 확인 퀴즈 1문제 | Babbel 듣기→퀴즈 (research/2026-10-30.md), LingQ 질문 레슨 (research/2026-11-03.md) | M | 중간 |
 | 예문 빈칸 채우기 문제 (그 단원 단어의 짧은 예문에서 단어 빼기) | Lingvist 문장 속 카드 (research/2026-11-01.md), Clozemaster 빈칸 문장·초보자 부담 비판 (research/2026-11-05.md) | M | 중간 |
@@ -81,3 +84,4 @@
 | 2026-11-13 | Anki FSRS 간격 반복·Again/Good 채점 권장, HelloTalk 원어민 교정 — 복습 시점·스스로 채점 부담·오답 보여 주기 관점 |
 | 2026-11-18 | Busuu Grammar Review·Mistake Repair, Loora 대화 중 교정·'핵심 한 가지' 피드백 — 배운 문법 다시 꺼내기·초보자 피드백 양 관점 |
 | 2026-11-26 | Promova 난독증 모드·백색소음·실생활 플래시카드, Tandem 채팅 교정·교정 빈도 설정 — 부담 조절 설정·반복 실수 피드백 관점 |
+| 2026-11-27 | Jumpspeak '첫날부터 말하기'·힌트·초보자 구조 부족 비판, Falou 일상 대화·음성 인식 불만 — 말하기 우선 앱의 초보자 막힘 관점 |

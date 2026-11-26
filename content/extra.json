@@ -1809,6 +1809,129 @@
           "ko": "고맙습니다!"
         }
       ]
+    },
+    {
+      "id": "d20261127",
+      "date": "2026-11-27",
+      "name": "회사에서",
+      "roles": {
+        "A": "직장 동료",
+        "B": "나"
+      },
+      "words": [
+        {
+          "en": "coworker",
+          "ko": "직장 동료",
+          "ex": "My coworker is very kind.",
+          "exKo": "제 직장 동료는 아주 친절해요.",
+          "emo": "🧑‍💼"
+        },
+        {
+          "en": "boss",
+          "ko": "상사",
+          "ex": "My boss is in a meeting now.",
+          "exKo": "상사는 지금 회의 중이에요.",
+          "emo": "👔"
+        },
+        {
+          "en": "lunch break",
+          "ko": "점심시간",
+          "ex": "My lunch break is at noon.",
+          "exKo": "제 점심시간은 12시예요.",
+          "emo": "🍱"
+        },
+        {
+          "en": "day off",
+          "ko": "쉬는 날",
+          "ex": "Tomorrow is my day off.",
+          "exKo": "내일은 제가 쉬는 날이에요.",
+          "emo": "🏖️"
+        },
+        {
+          "en": "deadline",
+          "ko": "마감일",
+          "ex": "The deadline is this Friday.",
+          "exKo": "마감은 이번 주 금요일이에요.",
+          "emo": "⏰"
+        },
+        {
+          "en": "desk",
+          "ko": "책상, 자리",
+          "ex": "Your desk is by the window.",
+          "exKo": "자리는 창가 쪽이에요.",
+          "emo": "🗄️"
+        },
+        {
+          "en": "printer",
+          "ko": "프린터",
+          "ex": "The printer isn't working.",
+          "exKo": "프린터가 안 돼요.",
+          "emo": "🖨️"
+        },
+        {
+          "en": "schedule",
+          "ko": "일정",
+          "ex": "What's your schedule today?",
+          "exKo": "오늘 일정이 어떻게 돼요?",
+          "emo": "📅"
+        },
+        {
+          "en": "get off work",
+          "ko": "퇴근하다",
+          "ex": "I get off work at six.",
+          "exKo": "저는 6시에 퇴근해요.",
+          "emo": "🏃"
+        },
+        {
+          "en": "project",
+          "ko": "프로젝트",
+          "ex": "I'm working on a new project.",
+          "exKo": "새 프로젝트를 하고 있어요.",
+          "emo": "📊"
+        }
+      ],
+      "dialog": [
+        {
+          "who": "A",
+          "en": "Hi! You're new here, right? I'm Jenny.",
+          "ko": "안녕하세요! 새로 오셨죠? 저는 제니예요."
+        },
+        {
+          "who": "B",
+          "en": "Yes, I'm Minho. Today is my first day.",
+          "ko": "네, 민호예요. 오늘이 첫 출근이에요."
+        },
+        {
+          "who": "A",
+          "en": "Welcome! Your desk is right next to mine.",
+          "ko": "환영해요! 자리가 바로 제 옆이에요."
+        },
+        {
+          "who": "B",
+          "en": "Great. Where's the printer?",
+          "ko": "잘됐네요. 프린터는 어디 있어요?"
+        },
+        {
+          "who": "A",
+          "en": "It's by the kitchen. Would you like to get lunch with us?",
+          "ko": "탕비실 옆에 있어요. 저희랑 점심 같이 드실래요?"
+        },
+        {
+          "who": "B",
+          "en": "Sure! When's our lunch break?",
+          "ko": "좋아요! 점심시간이 언제예요?"
+        },
+        {
+          "who": "A",
+          "en": "At noon. Our boss sometimes comes, too.",
+          "ko": "12시요. 팀장님도 가끔 같이 가요."
+        },
+        {
+          "who": "B",
+          "en": "Sounds good. See you at noon!",
+          "ko": "좋아요. 12시에 봬요!"
+        }
+      ]
     }
   ],
   "grammar": [
@@ -2606,6 +2729,59 @@
           "k": "죄송해요, 이건 못 입겠어요. 너무 꽉 껴요."
         }
       ]
+    },
+    {
+      "date": "2026-11-27",
+      "level": "A2",
+      "t": "Would you like ~? (권하기·초대하기)",
+      "s": "정중하게 권하고 함께하자고 말하기",
+      "b": "<b>Would you like + 명사?</b> = ~ 드릴까요? / ~ 드실래요?<br>Would you like some coffee? = 커피 좀 드실래요?<br><b>Would you like to + 동사원형?</b> = ~하실래요?<br>Would you like to join us? = 저희랑 같이 하실래요?<br>대답: <b>Yes, I'd love to.</b> / <b>Sure, thanks.</b> / <b>Sorry, I can't.</b><br>Do you want ~?보다 더 <b>정중한</b> 말이에요.",
+      "ex": [
+        [
+          "Would you like some water?",
+          "물 좀 드릴까요?"
+        ],
+        [
+          "Would you like to have lunch with us?",
+          "저희랑 점심 같이 드실래요?"
+        ],
+        [
+          "Would you like a window seat?",
+          "창가 자리로 드릴까요?"
+        ]
+      ],
+      "qz": [
+        {
+          "q": "Would you ___ some coffee?",
+          "o": [
+            "like",
+            "want to",
+            "liking"
+          ],
+          "a": 0,
+          "k": "커피 좀 드실래요?"
+        },
+        {
+          "q": "Would you like ___ lunch with us?",
+          "o": [
+            "having",
+            "to have",
+            "have"
+          ],
+          "a": 1,
+          "k": "저희랑 점심 같이 드실래요?"
+        },
+        {
+          "q": "Would you like ___ cookie?",
+          "o": [
+            "to",
+            "an",
+            "a"
+          ],
+          "a": 2,
+          "k": "쿠키 하나 드실래요?"
+        }
+      ]
     }
   ],
   "expressions": [
@@ -2983,6 +3159,31 @@
         ],
         "a": 1
       }
+    },
+    {
+      "date": "2026-11-27",
+      "en": "Do you have a minute?",
+      "ko": "잠깐 시간 괜찮아요?",
+      "note": "말을 걸기 전에 상대가 잠깐 이야기할 수 있는지 먼저 묻는 말이에요. 회사에서 상사나 동료에게 자주 써요.",
+      "ex": [
+        [
+          "Do you have a minute? I have a quick question.",
+          "잠깐 시간 괜찮아요? 짧게 물어볼 게 있어요."
+        ],
+        [
+          "Hi, do you have a minute to talk?",
+          "안녕하세요, 잠깐 얘기할 시간 있어요?"
+        ]
+      ],
+      "quiz": {
+        "q": "동료에게 '잠깐 시간 괜찮아요?'라고 물으려면?",
+        "o": [
+          "Do you have a time?",
+          "Do you have a minute?",
+          "Are you a minute?"
+        ],
+        "a": 1
+      }
     }
   ],
   "news": [
@@ -3075,6 +3276,11 @@
       "date": "2026-11-26",
       "title": "새 단원 '옷 가게에서' + 꼭 기억할 단어",
       "body": "입어 보다, 탈의실, 꽉 끼는, 반품하다처럼 옷을 사고 입어 볼 때 쓰는 말을 배워요. 문법은 '너무 ~해요 / 충분히 ~해요'를 말하는 too · enough예요. 이제 레슨이 끝나면 이번에 가장 많이 틀린 단어 하나를 '오늘 꼭 기억할 단어'로 예문과 함께 보여 드려요."
+    },
+    {
+      "date": "2026-11-27",
+      "title": "새 단원 '회사에서'",
+      "body": "직장 동료, 점심시간, 마감일, 퇴근하다처럼 회사에서 동료와 인사하고 이야기할 때 쓰는 말을 배워요. 문법은 정중하게 권하고 함께하자고 말하는 Would you like ~?예요."
     }
   ]
 }

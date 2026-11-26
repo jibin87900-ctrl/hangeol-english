@@ -1,5 +1,12 @@
 # 변경 기록
 
+## 2026-11-27
+- 새 단원 '회사에서' (coworker, boss, lunch break, day off, deadline, desk, printer, schedule, get off work, project 10단어 + 첫 출근 날 옆자리 동료와의 대화)
+- 문법 36과 'Would you like ~? (권하기·초대하기)', 오늘의 표현 'Do you have a minute?'
+- 기능 변경 없음 (S·낮은 위험 후보가 없어 콘텐츠만 추가)
+- 다듬기: 최근 3일(공항·전화·옷 가게) 다시 확인, 고칠 곳 없음
+- 리서치: Jumpspeak 말하기 우선·힌트, Falou 음성 인식 불만 (`research/2026-11-27.md`)
+
 ## 2026-11-26
 - 새 단원 '옷 가게에서' (smaller, pants, fitting room, loose, tight, medium, fit, discount, refund, return 10단어 + 옷 가게 직원과 재킷을 입어 보는 대화)
 - 문법 35과 'too · enough (너무 ~해요, 충분히 ~해요)', 오늘의 표현 'I'm just looking.'
