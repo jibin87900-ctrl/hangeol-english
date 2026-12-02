@@ -5,6 +5,9 @@
 ## 후보 (우선순위 순)
 | 아이디어 | 근거·출처 | 크기 | 위험 |
 |---|---|---|---|
+| 회화 줄 '3번 반복 듣기' 버튼 (줄 사이 짧은 쉼, 저장 키 추가 없음) | Glossika 반복 횟수 설정 (research/2026-12-03.md) | M | 낮음 |
+| 회화 전체 듣기에 '따라 말할 틈' 토글 (줄 사이 쉬는 시간, 기본 꺼짐) | Glossika 쉬는 시간 설정 (research/2026-12-03.md) | M | 낮음 |
+| 단어·문장 듣기 기본 속도 '천천히' 설정 (저장 키 추가) | Glossika 0.5~1.25배 속도 (research/2026-12-03.md) | M | 낮음 |
 | 말하기 인식 실패(소리 없음) 때 오답과 구분해 '잘 안 들렸어요 · 다시/넘어가기' 안내 | Jumpspeak·Falou 음성 인식 불만 (research/2026-11-27.md) | M | 낮음 |
 | 단어장에 '최근 꼭 기억할 단어' 모아 보기 (결과 화면에 나온 단어, 저장 키 추가) | Tandem 반복 실수 교정 (research/2026-11-26.md) | M | 낮음 |
 | 설정에 '글자 크게' 토글 (저장 키 추가) | Promova 접근성 설정 (research/2026-11-26.md) | M | 낮음 |
@@ -12,7 +15,7 @@
 | 문장 만들기 오답 화면에 '내 답 ↔ 정답' 나란히, 틀린 단어만 색 표시 | HelloTalk 인라인 교정 (research/2026-11-13.md) | M | 낮음 |
 | 약한 단어 복습에서 최근 연달아 2번 맞힌 단어는 뒤로 (저장 키 추가 없음) | Anki FSRS·SM-2 'Ease Hell' (research/2026-11-13.md) | M | 낮음 |
 | 문법 퀴즈에 '왜 이 답인지' 한 줄 설명 (qz[].why 선택 필드) | Duolingo Explain My Answer (research/2026-11-02.md) | M | 낮음 |
-| 회화 듣기에서 내 역할(B) 문장 가리기 → 떠올린 뒤 탭해서 확인 | Speak 말하기 드릴 (research/2026-10-28.md), Pimsleur 기대 원리 (research/2026-11-04.md), Rosetta Stone Milestone (research/2026-11-05.md), Duolingo Falstaff 통화 (research/2026-11-12.md) | M | 낮음 |
+| 회화 듣기에서 내 역할(B) 문장 가리기 → 떠올린 뒤 탭해서 확인 | Speak 말하기 드릴 (research/2026-10-28.md), Pimsleur 기대 원리 (research/2026-11-04.md), Rosetta Stone Milestone (research/2026-11-05.md), Duolingo Falstaff 통화 (research/2026-11-12.md), Glossika '따라 한 문장≠만든 문장' 비판 (research/2026-12-03.md) | M | 낮음 |
 | 위 'B 문장 가리기'에 막힐 때 '첫 단어 힌트' 버튼 | Duolingo Falstaff 표현 제안 (research/2026-11-12.md), Jumpspeak 막히면 힌트 (research/2026-11-27.md) | M | 낮음 |
 | 문법 탭에 '문법 카드' 목록 (끝낸 과의 제목·핵심 한 줄·예문 1개, 저장 키 추가 없음) | LingoDeer 지식 카드 (research/2026-11-04.md) | M | 낮음 |
 | 문법 탭에서 끝낸 과 '다시 풀기' (퀴즈 3문제만, 저장 키 추가 없음) | Busuu Grammar Review (research/2026-11-18.md) | M | 낮음 |
@@ -20,7 +23,7 @@
 | 지난 매일 단원 대화를 단원 목록에서 바로 다시 듣기 | Pimsleur '지난 대화 찾기 어렵다' 불만 (research/2026-11-04.md) | M | 낮음 |
 | 말하기 판정 '너그럽게/보통' 설정 (저장 키 추가) | Rosetta Stone TruAccent 민감도 조절 (research/2026-11-05.md) | M | 낮음 |
 | 오늘의 표현 따라 말하기(마이크) 버튼 | Cake 표현 말하기 (research/2026-10-29.md) | M | 낮음 |
-| 회화 대화 줄의 단어를 눌러 뜻 보기·단어장에 담기 | Praktika 단어 저장 (research/2026-10-31.md), Beelinguapp 길게 눌러 뜻 보기 (research/2026-11-06.md) | M | 낮음 |
+| 회화 대화 줄의 단어를 눌러 뜻 보기·단어장에 담기 | Praktika 단어 저장 (research/2026-10-31.md), Beelinguapp 길게 눌러 뜻 보기 (research/2026-11-06.md), FluentU 누르면 뜻 나오는 자막 (research/2026-12-03.md) | M | 낮음 |
 | 매일 단원에 '나의 시점으로 다시 보기' 요약 1~2문장 (retell 선택 필드) | LingQ Mini Stories 다시 말하기 (research/2026-11-03.md) | M | 낮음 |
 | '5분 빠른 복습' 버튼 (시간 표시, 5분 뒤 자연스럽게 끝내기) | Drops 5분 세션 (research/2026-11-03.md) | M | 낮음 |
 | 지난 표현으로 복습 퀴즈 (주 1회 3문제 등) | Cake 반복 퀴즈 (research/2026-10-29.md) | M | 낮음 |
@@ -85,3 +88,4 @@
 | 2026-11-18 | Busuu Grammar Review·Mistake Repair, Loora 대화 중 교정·'핵심 한 가지' 피드백 — 배운 문법 다시 꺼내기·초보자 피드백 양 관점 |
 | 2026-11-26 | Promova 난독증 모드·백색소음·실생활 플래시카드, Tandem 채팅 교정·교정 빈도 설정 — 부담 조절 설정·반복 실수 피드백 관점 |
 | 2026-11-27 | Jumpspeak '첫날부터 말하기'·힌트·초보자 구조 부족 비판, Falou 일상 대화·음성 인식 불만 — 말하기 우선 앱의 초보자 막힘 관점 |
+| 2026-12-03 | Glossika 문장 반복 횟수·속도·쉬는 시간 설정과 '설명 없는 반복' 비판, FluentU 누르는 자막·수동적 학습 비판 — 듣기 반복량 조절·맥락 속 단어 확인 관점 |

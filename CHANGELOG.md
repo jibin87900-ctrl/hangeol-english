@@ -1,5 +1,12 @@
 # 변경 기록
 
+## 2026-12-03
+- 새 단원 '우체국에서' (post office, send, letter, envelope, postcard, mailbox, overseas, weigh, fragile, tracking number 10단어 + 우체국 직원에게 해외 소포를 보내는 대화)
+- 문법 37과 'It takes ~ (시간이 걸려요)', 오늘의 표현 'Could you say that again?'
+- 기능 변경 없음 (S·낮은 위험 후보가 아직 앞선 M 작업에 묶여 있어 콘텐츠만 추가)
+- 다듬기: 최근 3일(전화·옷 가게·회사) 다시 확인, 고칠 곳 없음
+- 리서치: Glossika 문장 반복·속도 설정, FluentU 누르는 자막 (`research/2026-12-03.md`)
+
 ## 2026-11-27
 - 새 단원 '회사에서' (coworker, boss, lunch break, day off, deadline, desk, printer, schedule, get off work, project 10단어 + 첫 출근 날 옆자리 동료와의 대화)
 - 문법 36과 'Would you like ~? (권하기·초대하기)', 오늘의 표현 'Do you have a minute?'

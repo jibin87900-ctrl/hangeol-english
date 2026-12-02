@@ -1932,6 +1932,129 @@
           "ko": "좋아요. 12시에 봬요!"
         }
       ]
+    },
+    {
+      "id": "d20261203",
+      "date": "2026-12-03",
+      "name": "우체국에서",
+      "roles": {
+        "A": "우체국 직원",
+        "B": "나"
+      },
+      "words": [
+        {
+          "en": "post office",
+          "ko": "우체국",
+          "ex": "Where is the post office?",
+          "exKo": "우체국이 어디 있어요?",
+          "emo": "🏤"
+        },
+        {
+          "en": "send",
+          "ko": "보내다",
+          "ex": "I want to send this to my mom.",
+          "exKo": "이거 엄마한테 보내고 싶어요.",
+          "emo": "📤"
+        },
+        {
+          "en": "letter",
+          "ko": "편지",
+          "ex": "I wrote a letter to my friend.",
+          "exKo": "친구에게 편지를 썼어요.",
+          "emo": "💌"
+        },
+        {
+          "en": "envelope",
+          "ko": "봉투",
+          "ex": "I need a big envelope.",
+          "exKo": "큰 봉투가 필요해요.",
+          "emo": "✉️"
+        },
+        {
+          "en": "postcard",
+          "ko": "엽서",
+          "ex": "I sent a postcard from Paris.",
+          "exKo": "파리에서 엽서를 보냈어요.",
+          "emo": "🏞️"
+        },
+        {
+          "en": "mailbox",
+          "ko": "우체통",
+          "ex": "The mailbox is across the street.",
+          "exKo": "우체통은 길 건너편에 있어요.",
+          "emo": "📮"
+        },
+        {
+          "en": "overseas",
+          "ko": "해외로",
+          "ex": "I'm sending it overseas.",
+          "exKo": "그거 해외로 보내요.",
+          "emo": "🌏"
+        },
+        {
+          "en": "weigh",
+          "ko": "무게를 재다",
+          "ex": "Can you weigh this box?",
+          "exKo": "이 상자 무게 좀 재 주실래요?",
+          "emo": "⚖️"
+        },
+        {
+          "en": "fragile",
+          "ko": "깨지기 쉬운",
+          "ex": "Be careful. It's fragile.",
+          "exKo": "조심하세요. 깨지기 쉬워요.",
+          "emo": "🥚"
+        },
+        {
+          "en": "tracking number",
+          "ko": "운송장 번호",
+          "ex": "Here's your tracking number.",
+          "exKo": "여기 운송장 번호예요.",
+          "emo": "🔢"
+        }
+      ],
+      "dialog": [
+        {
+          "who": "A",
+          "en": "Hi, how can I help you?",
+          "ko": "안녕하세요, 무엇을 도와드릴까요?"
+        },
+        {
+          "who": "B",
+          "en": "I'd like to send this box overseas.",
+          "ko": "이 상자를 해외로 보내고 싶어요."
+        },
+        {
+          "who": "A",
+          "en": "Sure. Where is it going?",
+          "ko": "네. 어디로 보내세요?"
+        },
+        {
+          "who": "B",
+          "en": "To Canada. It's fragile, so please be careful.",
+          "ko": "캐나다요. 깨지기 쉬운 거라 조심해 주세요."
+        },
+        {
+          "who": "A",
+          "en": "No problem. Let me weigh it first.",
+          "ko": "알겠어요. 먼저 무게를 잴게요."
+        },
+        {
+          "who": "B",
+          "en": "How long does it take?",
+          "ko": "얼마나 걸려요?"
+        },
+        {
+          "who": "A",
+          "en": "About a week. Here's your tracking number.",
+          "ko": "일주일 정도요. 여기 운송장 번호예요."
+        },
+        {
+          "who": "B",
+          "en": "Thank you. Can I get some stamps, too?",
+          "ko": "고마워요. 우표도 좀 살 수 있을까요?"
+        }
+      ]
     }
   ],
   "grammar": [
@@ -2782,6 +2905,59 @@
           "k": "쿠키 하나 드실래요?"
         }
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "level": "A2",
+      "t": "It takes ~ (시간이 걸려요)",
+      "s": "어떤 일에 시간이 얼마나 걸리는지 말하기",
+      "b": "<b>It takes + 시간</b> = ~ 걸려요<br>It takes ten minutes. = 10분 걸려요.<br>질문은 <b>How long does it take?</b> = 얼마나 걸려요?<br>무엇을 하는 데 걸리는지는 <b>to + 동사원형</b>을 붙여요.<br>It takes an hour to get there. = 거기 가는 데 한 시간 걸려요.<br>지난 일은 <b>took</b>: It took two days. = 이틀 걸렸어요.",
+      "ex": [
+        [
+          "It takes about a week.",
+          "일주일 정도 걸려요."
+        ],
+        [
+          "How long does it take to get to the airport?",
+          "공항까지 가는 데 얼마나 걸려요?"
+        ],
+        [
+          "It took two hours.",
+          "두 시간 걸렸어요."
+        ]
+      ],
+      "qz": [
+        {
+          "q": "It ___ about ten minutes.",
+          "o": [
+            "takes",
+            "take",
+            "taking"
+          ],
+          "a": 0,
+          "k": "10분 정도 걸려요."
+        },
+        {
+          "q": "How long does it ___?",
+          "o": [
+            "takes",
+            "take",
+            "took"
+          ],
+          "a": 1,
+          "k": "얼마나 걸려요?"
+        },
+        {
+          "q": "It takes an hour ___ get there.",
+          "o": [
+            "for",
+            "to",
+            "at"
+          ],
+          "a": 1,
+          "k": "거기 가는 데 한 시간 걸려요."
+        }
+      ]
     }
   ],
   "expressions": [
@@ -3184,6 +3360,31 @@
         ],
         "a": 1
       }
+    },
+    {
+      "date": "2026-12-03",
+      "en": "Could you say that again?",
+      "ko": "다시 한 번 말해 주시겠어요?",
+      "note": "상대의 말을 잘 못 알아들었을 때 정중하게 다시 말해 달라고 하는 말이에요. 가게나 우체국처럼 직원이 빨리 말할 때 쓰기 좋아요.",
+      "ex": [
+        [
+          "Sorry, could you say that again?",
+          "죄송한데, 다시 한 번 말해 주시겠어요?"
+        ],
+        [
+          "Could you say that again, more slowly?",
+          "좀 더 천천히 다시 말해 주시겠어요?"
+        ]
+      ],
+      "quiz": {
+        "q": "직원의 말을 잘 못 알아들었을 때 정중하게 하는 말은?",
+        "o": [
+          "Could you say that again?",
+          "Can you speak again me?",
+          "Say again, please me."
+        ],
+        "a": 0
+      }
     }
   ],
   "news": [
@@ -3281,6 +3482,11 @@
       "date": "2026-11-27",
       "title": "새 단원 '회사에서'",
       "body": "직장 동료, 점심시간, 마감일, 퇴근하다처럼 회사에서 동료와 인사하고 이야기할 때 쓰는 말을 배워요. 문법은 정중하게 권하고 함께하자고 말하는 Would you like ~?예요."
+    },
+    {
+      "date": "2026-12-03",
+      "title": "새 단원 '우체국에서'",
+      "body": "보내다, 봉투, 해외로, 깨지기 쉬운, 운송장 번호처럼 우체국에서 소포를 보낼 때 쓰는 말을 배워요. 문법은 시간이 얼마나 걸리는지 말하는 It takes ~예요."
     }
   ]
 }
