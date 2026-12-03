@@ -1,5 +1,12 @@
 # 변경 기록
 
+## 2026-12-04
+- 새 단원 '택시 타기' (driver, seat belt, trunk, traffic, pull over, straight, fare, in a hurry, card, get out 10단어 + 급하게 시청까지 택시를 타고 카드로 계산하는 대화)
+- 문법 38과 'by · on (무엇으로 가요, 무엇으로 내요)', 오늘의 표현 'Right here is fine.'
+- 기능 변경 없음 (S·낮은 위험 후보가 아직 앞선 M 작업에 묶여 있어 콘텐츠만 추가)
+- 다듬기: 최근 3일(옷 가게·회사·우체국) 다시 확인, 'overseas' 예문 해석을 '이거 해외로 보내려고요.'로 더 자연스럽게 고침
+- 리서치: Speakly 빈도순 단어·LIVE 상황, Talkpal 역할극·초보자 난이도 (`research/2026-12-04.md`)
+
 ## 2026-12-03
 - 새 단원 '우체국에서' (post office, send, letter, envelope, postcard, mailbox, overseas, weigh, fragile, tracking number 10단어 + 우체국 직원에게 해외 소포를 보내는 대화)
 - 문법 37과 'It takes ~ (시간이 걸려요)', 오늘의 표현 'Could you say that again?'

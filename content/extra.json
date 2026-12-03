@@ -1988,7 +1988,7 @@
           "en": "overseas",
           "ko": "해외로",
           "ex": "I'm sending it overseas.",
-          "exKo": "그거 해외로 보내요.",
+          "exKo": "이거 해외로 보내려고요.",
           "emo": "🌏"
         },
         {
@@ -2053,6 +2053,129 @@
           "who": "B",
           "en": "Thank you. Can I get some stamps, too?",
           "ko": "고마워요. 우표도 좀 살 수 있을까요?"
+        }
+      ]
+    },
+    {
+      "id": "d20261204",
+      "date": "2026-12-04",
+      "name": "택시 타기",
+      "roles": {
+        "A": "택시 기사",
+        "B": "나"
+      },
+      "words": [
+        {
+          "en": "driver",
+          "ko": "운전기사",
+          "ex": "The driver was very kind.",
+          "exKo": "기사님이 아주 친절했어요.",
+          "emo": "🧑‍✈️"
+        },
+        {
+          "en": "seat belt",
+          "ko": "안전벨트",
+          "ex": "Please put on your seat belt.",
+          "exKo": "안전벨트 매 주세요.",
+          "emo": "🔒"
+        },
+        {
+          "en": "trunk",
+          "ko": "(차) 트렁크",
+          "ex": "Can you open the trunk?",
+          "exKo": "트렁크 좀 열어 주시겠어요?",
+          "emo": "🧳"
+        },
+        {
+          "en": "traffic",
+          "ko": "차량 (교통량)",
+          "ex": "There's a lot of traffic today.",
+          "exKo": "오늘 차가 많이 막혀요.",
+          "emo": "🚗"
+        },
+        {
+          "en": "pull over",
+          "ko": "차를 세우다",
+          "ex": "Can you pull over here?",
+          "exKo": "여기 세워 주실 수 있어요?",
+          "emo": "🅿️"
+        },
+        {
+          "en": "straight",
+          "ko": "똑바로, 쭉",
+          "ex": "Go straight for two blocks.",
+          "exKo": "두 블록 쭉 가 주세요.",
+          "emo": "⬆️"
+        },
+        {
+          "en": "fare",
+          "ko": "(교통) 요금",
+          "ex": "How much is the fare?",
+          "exKo": "요금이 얼마예요?",
+          "emo": "💰"
+        },
+        {
+          "en": "in a hurry",
+          "ko": "급한, 서두르는",
+          "ex": "Sorry, I'm in a hurry.",
+          "exKo": "죄송해요, 제가 좀 급해요.",
+          "emo": "⏱️"
+        },
+        {
+          "en": "card",
+          "ko": "카드",
+          "ex": "Can I pay by card?",
+          "exKo": "카드로 계산해도 돼요?",
+          "emo": "💳"
+        },
+        {
+          "en": "get out",
+          "ko": "(차에서) 내리다",
+          "ex": "I'll get out here.",
+          "exKo": "여기서 내릴게요.",
+          "emo": "🚪"
+        }
+      ],
+      "dialog": [
+        {
+          "who": "A",
+          "en": "Hi! Where are you going?",
+          "ko": "안녕하세요! 어디로 가세요?"
+        },
+        {
+          "who": "B",
+          "en": "City Hall, please. I'm a little in a hurry.",
+          "ko": "시청이요. 제가 좀 급해서요."
+        },
+        {
+          "who": "A",
+          "en": "Okay. Please put on your seat belt.",
+          "ko": "알겠어요. 안전벨트 매 주세요."
+        },
+        {
+          "who": "B",
+          "en": "Sure. How long does it take?",
+          "ko": "네. 얼마나 걸려요?"
+        },
+        {
+          "who": "A",
+          "en": "About twenty minutes. There's a lot of traffic today.",
+          "ko": "20분쯤요. 오늘 차가 많이 막혀요."
+        },
+        {
+          "who": "B",
+          "en": "Okay. Please go straight and pull over by the bank.",
+          "ko": "알겠어요. 쭉 가서 은행 앞에 세워 주세요."
+        },
+        {
+          "who": "A",
+          "en": "Here we are. That's eighteen dollars.",
+          "ko": "다 왔어요. 18달러예요."
+        },
+        {
+          "who": "B",
+          "en": "Can I pay by card?",
+          "ko": "카드로 계산해도 돼요?"
         }
       ]
     }
@@ -2958,6 +3081,59 @@
           "k": "거기 가는 데 한 시간 걸려요."
         }
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "level": "A2",
+      "t": "by · on (무엇으로 가요, 무엇으로 내요)",
+      "s": "교통수단과 계산 방법 말하기",
+      "b": "<b>by + 교통수단</b> = ~로 (가요)<br>I go to work by bus. = 버스로 출근해요.<br>by 뒤에는 a나 the를 붙이지 않아요: by a taxi (X)<br><b>걸어서</b>는 by가 아니라 <b>on foot</b>: I go to school on foot.<br>계산할 때도 <b>by card</b> = 카드로, 현금은 <b>in cash</b>라고 해요.",
+      "ex": [
+        [
+          "I usually go to work by subway.",
+          "저는 보통 지하철로 출근해요."
+        ],
+        [
+          "Let's go by taxi. It's faster.",
+          "택시로 가요. 그게 더 빨라요."
+        ],
+        [
+          "Can I pay by card?",
+          "카드로 계산해도 돼요?"
+        ]
+      ],
+      "qz": [
+        {
+          "q": "I go to work ___ bus.",
+          "o": [
+            "by",
+            "with",
+            "on a"
+          ],
+          "a": 0,
+          "k": "저는 버스로 출근해요."
+        },
+        {
+          "q": "It's close. I go there on ___.",
+          "o": [
+            "walk",
+            "foot",
+            "feet"
+          ],
+          "a": 1,
+          "k": "가까워요. 거기는 걸어서 가요."
+        },
+        {
+          "q": "Can I pay ___ card?",
+          "o": [
+            "at",
+            "to",
+            "by"
+          ],
+          "a": 2,
+          "k": "카드로 계산해도 돼요?"
+        }
+      ]
     }
   ],
   "expressions": [
@@ -3385,6 +3561,31 @@
         ],
         "a": 0
       }
+    },
+    {
+      "date": "2026-12-04",
+      "en": "Right here is fine.",
+      "ko": "여기서 세워 주시면 돼요.",
+      "note": "택시에서 내리고 싶은 곳에 왔을 때 기사님께 하는 말이에요. 앞에 Thanks를 붙이면 더 부드러워요.",
+      "ex": [
+        [
+          "Thanks. Right here is fine.",
+          "고마워요. 여기서 세워 주시면 돼요."
+        ],
+        [
+          "Oh, right here is fine. I'll get out here.",
+          "아, 여기서 세워 주시면 돼요. 여기서 내릴게요."
+        ]
+      ],
+      "quiz": {
+        "q": "택시가 목적지 앞에 왔어요. '여기서 세워 주시면 돼요'라고 하려면?",
+        "o": [
+          "Right here is fine.",
+          "Here is stop fine.",
+          "Stop me here good."
+        ],
+        "a": 0
+      }
     }
   ],
   "news": [
@@ -3487,6 +3688,11 @@
       "date": "2026-12-03",
       "title": "새 단원 '우체국에서'",
       "body": "보내다, 봉투, 해외로, 깨지기 쉬운, 운송장 번호처럼 우체국에서 소포를 보낼 때 쓰는 말을 배워요. 문법은 시간이 얼마나 걸리는지 말하는 It takes ~예요."
+    },
+    {
+      "date": "2026-12-04",
+      "title": "새 단원 '택시 타기'",
+      "body": "안전벨트, 차가 막히다, 차를 세우다, 요금처럼 택시를 탈 때 쓰는 말을 배워요. 문법은 '버스로 가요, 카드로 낼게요'처럼 수단을 말하는 by · on이에요."
     }
   ]
 }
