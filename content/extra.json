@@ -2070,7 +2070,7 @@
           "ko": "운전기사",
           "ex": "The driver was very kind.",
           "exKo": "기사님이 아주 친절했어요.",
-          "emo": "🧑‍✈️"
+          "emo": "🚕"
         },
         {
           "en": "seat belt",
@@ -2144,7 +2144,7 @@
         },
         {
           "who": "B",
-          "en": "City Hall, please. I'm a little in a hurry.",
+          "en": "City Hall, please. I'm kind of in a hurry.",
           "ko": "시청이요. 제가 좀 급해서요."
         },
         {
@@ -2176,6 +2176,129 @@
           "who": "B",
           "en": "Can I pay by card?",
           "ko": "카드로 계산해도 돼요?"
+        }
+      ]
+    },
+    {
+      "id": "d20261210",
+      "date": "2026-12-10",
+      "name": "영화관에서",
+      "roles": {
+        "A": "매표소 직원",
+        "B": "나"
+      },
+      "words": [
+        {
+          "en": "movie theater",
+          "ko": "영화관",
+          "ex": "Let's meet at the movie theater.",
+          "exKo": "영화관에서 만나요.",
+          "emo": "🎦"
+        },
+        {
+          "en": "showtime",
+          "ko": "상영 시간",
+          "ex": "What's the next showtime?",
+          "exKo": "다음 상영은 몇 시예요?",
+          "emo": "🕖"
+        },
+        {
+          "en": "sold out",
+          "ko": "매진된",
+          "ex": "Sorry, that show is sold out.",
+          "exKo": "죄송해요, 그 회차는 매진이에요.",
+          "emo": "🚫"
+        },
+        {
+          "en": "aisle seat",
+          "ko": "통로 쪽 자리",
+          "ex": "Can I get an aisle seat?",
+          "exKo": "통로 쪽 자리로 주실 수 있어요?",
+          "emo": "💺"
+        },
+        {
+          "en": "row",
+          "ko": "(좌석) 줄, 열",
+          "ex": "We're in row F.",
+          "exKo": "저희는 F열이에요.",
+          "emo": "🔠"
+        },
+        {
+          "en": "popcorn",
+          "ko": "팝콘",
+          "ex": "A large popcorn, please.",
+          "exKo": "팝콘 큰 걸로 주세요.",
+          "emo": "🍿"
+        },
+        {
+          "en": "subtitles",
+          "ko": "자막",
+          "ex": "Does it have subtitles?",
+          "exKo": "자막 있어요?",
+          "emo": "💬"
+        },
+        {
+          "en": "trailer",
+          "ko": "(영화) 예고편",
+          "ex": "The trailer looks great.",
+          "exKo": "예고편이 정말 재밌어 보여요.",
+          "emo": "🎞️"
+        },
+        {
+          "en": "scary",
+          "ko": "무서운",
+          "ex": "This movie is too scary.",
+          "exKo": "이 영화 너무 무서워요.",
+          "emo": "👻"
+        },
+        {
+          "en": "snack bar",
+          "ko": "(영화관) 매점",
+          "ex": "The snack bar is over there.",
+          "exKo": "매점은 저쪽에 있어요.",
+          "emo": "🌭"
+        }
+      ],
+      "dialog": [
+        {
+          "who": "A",
+          "en": "Hi! Which movie would you like to see?",
+          "ko": "안녕하세요! 어떤 영화 보실 거예요?"
+        },
+        {
+          "who": "B",
+          "en": "Two tickets for Space Trip, please. What's the next showtime?",
+          "ko": "'스페이스 트립' 두 장 주세요. 다음 상영은 몇 시예요?"
+        },
+        {
+          "who": "A",
+          "en": "The seven o'clock show is sold out. How about seven forty?",
+          "ko": "7시 회차는 매진이에요. 7시 40분은 어떠세요?"
+        },
+        {
+          "who": "B",
+          "en": "Okay, seven forty then. Can we sit together?",
+          "ko": "그럼 7시 40분으로 할게요. 같이 앉을 수 있어요?"
+        },
+        {
+          "who": "A",
+          "en": "Sure. You're in row F, seats one and two.",
+          "ko": "네. F열 1번, 2번이에요."
+        },
+        {
+          "who": "B",
+          "en": "Great. Does it have subtitles?",
+          "ko": "좋아요. 자막 있어요?"
+        },
+        {
+          "who": "A",
+          "en": "Yes, English subtitles. Enjoy the movie!",
+          "ko": "네, 영어 자막이 있어요. 재밌게 보세요!"
+        },
+        {
+          "who": "B",
+          "en": "Thanks! Where can I get popcorn?",
+          "ko": "고마워요! 팝콘은 어디서 사요?"
         }
       ]
     }
@@ -3108,7 +3231,7 @@
           "o": [
             "by",
             "with",
-            "on a"
+            "in"
           ],
           "a": 0,
           "k": "저는 버스로 출근해요."
@@ -3132,6 +3255,59 @@
           ],
           "a": 2,
           "k": "카드로 계산해도 돼요?"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "level": "A2",
+      "t": "Which ~? (어느 것을 골라요)",
+      "s": "몇 가지 중에서 하나를 고르라고 묻기",
+      "b": "<b>Which + 명사?</b> = 어느 ~? / 어떤 ~?<br>정해진 몇 가지 중에서 고를 때 써요.<br>Which movie do you want to see? = 어떤 영화 보고 싶어요?<br><b>Which one?</b> = 어느 거요?<br>Which one is yours? = 어느 게 당신 거예요?<br>고를 것이 정해져 있지 않으면 <b>What</b>을 써요.<br>What do you want to eat? = 뭐 먹고 싶어요?",
+      "ex": [
+        [
+          "Which seat is mine?",
+          "어느 자리가 제 거예요?"
+        ],
+        [
+          "Which one do you like, red or blue?",
+          "빨간 거랑 파란 거 중에 어느 게 좋아요?"
+        ],
+        [
+          "Which bus goes to City Hall?",
+          "어느 버스가 시청에 가요?"
+        ]
+      ],
+      "qz": [
+        {
+          "q": "___ one is yours, this or that?",
+          "o": [
+            "Which",
+            "Who",
+            "Where"
+          ],
+          "a": 0,
+          "k": "이거랑 저거 중에 어느 게 당신 거예요?"
+        },
+        {
+          "q": "Which movie ___ you want to see?",
+          "o": [
+            "are",
+            "do",
+            "is"
+          ],
+          "a": 1,
+          "k": "어떤 영화 보고 싶어요?"
+        },
+        {
+          "q": "Which bus ___ to the airport?",
+          "o": [
+            "go",
+            "going",
+            "goes"
+          ],
+          "a": 2,
+          "k": "어느 버스가 공항에 가요?"
         }
       ]
     }
@@ -3586,6 +3762,31 @@
         ],
         "a": 0
       }
+    },
+    {
+      "date": "2026-12-10",
+      "en": "Is this seat taken?",
+      "ko": "이 자리 주인 있어요?",
+      "note": "영화관이나 카페에서 비어 보이는 자리에 앉기 전에 묻는 말이에요. 대답은 보통 'No, go ahead.'(아니요, 앉으세요)나 'Sorry, it's taken.'(죄송해요, 자리 있어요)예요.",
+      "ex": [
+        [
+          "Excuse me, is this seat taken?",
+          "실례지만, 이 자리 주인 있어요?"
+        ],
+        [
+          "Is this seat taken? — No, go ahead.",
+          "이 자리 주인 있어요? — 아니요, 앉으세요."
+        ]
+      ],
+      "quiz": {
+        "q": "빈자리에 앉기 전에 '이 자리 주인 있어요?'라고 물으려면?",
+        "o": [
+          "Is this seat taken?",
+          "Is this seat busy?",
+          "Who is this seat?"
+        ],
+        "a": 0
+      }
     }
   ],
   "news": [
@@ -3693,6 +3894,11 @@
       "date": "2026-12-04",
       "title": "새 단원 '택시 타기'",
       "body": "안전벨트, 차가 막히다, 차를 세우다, 요금처럼 택시를 탈 때 쓰는 말을 배워요. 문법은 '버스로 가요, 카드로 낼게요'처럼 수단을 말하는 by · on이에요."
+    },
+    {
+      "date": "2026-12-10",
+      "title": "새 단원 '영화관에서'",
+      "body": "상영 시간, 매진, 통로 쪽 자리, 자막, 팝콘처럼 영화관에서 표를 살 때 쓰는 말을 배워요. 문법은 몇 가지 중에서 고르라고 묻는 Which ~?예요."
     }
   ]
 }

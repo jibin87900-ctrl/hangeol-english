@@ -1,5 +1,12 @@
 # 변경 기록
 
+## 2026-12-10
+- 새 단원 '영화관에서' (movie theater, showtime, sold out, aisle seat, row, popcorn, subtitles, trailer, scary, snack bar 10단어 + 매표소에서 표를 사고 자리·자막을 묻는 대화)
+- 문법 39과 'Which ~? (어느 것을 골라요)', 오늘의 표현 'Is this seat taken?'
+- 기능 변경 없음 (콘텐츠만 추가)
+- 다듬기: 최근 3일(회사·우체국·택시) 다시 확인 — 'by · on' 퀴즈 1번 보기 'on a'가 'I go to work on a bus.'로도 말이 돼 정답이 둘이 될 수 있어 'in'으로 바꿈, 택시 대화 'I'm a little in a hurry.'를 더 자연스러운 'I'm kind of in a hurry.'로, 'driver' 이모지를 🚕로
+- 리서치: EWA 영상·책 속 단어, Hello English 무료 레슨·안정성 비판 (`research/2026-12-10.md`)
+
 ## 2026-12-04
 - 새 단원 '택시 타기' (driver, seat belt, trunk, traffic, pull over, straight, fare, in a hurry, card, get out 10단어 + 급하게 시청까지 택시를 타고 카드로 계산하는 대화)
 - 문법 38과 'by · on (무엇으로 가요, 무엇으로 내요)', 오늘의 표현 'Right here is fine.'
