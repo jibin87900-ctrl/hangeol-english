@@ -1,5 +1,12 @@
 # 변경 기록
 
+## 2026-12-11
+- 새 단원 '추운 날 이야기' (freezing, chilly, below zero, weather forecast, slippery, gloves, scarf, boots, heater, bundle up 10단어 + 눈 소식에 친구가 장갑을 빌려주는 대화)
+- 문법 40과 'If ~ (만약 ~하면)', 오늘의 표현 'Stay warm!'
+- 단어장 '약한 단어 복습' 버튼 아래 '잊어버리기 전에 다시 보면 더 오래 기억해요' 한 줄 안내 (BACKLOG S·낮음) · 점검 항목 추가 · 캐시 v17
+- 다듬기: 최근 3일(우체국·택시·영화관) 다시 확인 — 택시 대화에서 'Okay.'가 연달아 나와 B의 말을 'I see. Please go straight…'(그렇군요. 쭉 가서…)로 바꿈
+- 리서치: Langua 막힐 때 도움·대화 뒤 플래시카드, Duolingo Max Roleplay·Video Call 자막·대본 (`research/2026-12-11.md`)
+
 ## 2026-12-10
 - 새 단원 '영화관에서' (movie theater, showtime, sold out, aisle seat, row, popcorn, subtitles, trailer, scary, snack bar 10단어 + 매표소에서 표를 사고 자리·자막을 묻는 대화)
 - 문법 39과 'Which ~? (어느 것을 골라요)', 오늘의 표현 'Is this seat taken?'

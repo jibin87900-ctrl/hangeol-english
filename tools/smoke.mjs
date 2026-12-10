@@ -172,6 +172,7 @@ try {
   }
   click(d.querySelector('.tab[data-v="words"]'), "탭 words"); await sleep(3);
   check(/오늘 봤어요|어제 봤어요|일 전에 봤어요/.test($("#v-words").textContent), "단어장에 '마지막으로 본 날'이 없음");
+  check(!!d.querySelector("#v-words .weak-tip"), "단어장에 복습 안내 한 줄이 없음");
   // 자주 틀린 단어만 보기 필터
   {
     const S = w.__hg.S, ids = Object.keys(S.words), saved = JSON.stringify(S.words);

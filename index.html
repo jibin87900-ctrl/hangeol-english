@@ -1442,6 +1442,7 @@ function renderWords(){
   $("#v-words").innerHTML = `<h1 class="h-title">단어장</h1>
     <div class="hero">${mascot("happy", 64)}<div class="bubble">지금까지 ${seen}개 단어를 봤고, ${strong}개는 확실히 외웠어요!<small>노란 막대가 많을수록 잘 아는 단어예요</small></div></div>
     <button class="b3 sun wide" data-act="weak"${seen < 4 ? " disabled" : ""}>${IC.bolt}약한 단어 복습${seen >= 4 ? " " + weakCount() + "개" : ""} +10 XP</button>
+    ${seen >= 4 ? `<p class="muted w-filter-note weak-tip">잊어버리기 전에 다시 보면 더 오래 기억해요. 하루 한 번 가볍게 복습해요.</p>` : ""}
     ${weakN ? `<div class="w-filter"><button class="chip${wordsWeakOnly ? " on" : ""}" data-act="words-weak" aria-pressed="${wordsWeakOnly}">${wordsWeakOnly ? "모든 단어 보기" : "자주 틀린 단어만 보기 " + weakN + "개"}</button></div>` : ""}
     ${wordsWeakOnly ? `<p class="muted w-filter-note">숙련도 막대가 1칸 이하인 단어예요. 눌러서 발음을 들어 보세요.</p>` : ""}
     <div class="unit-list">${units.map((u, ui) => {
