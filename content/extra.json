@@ -2424,6 +2424,129 @@
           "ko": "네. 그때 봐요!"
         }
       ]
+    },
+    {
+      "id": "d20261212",
+      "date": "2026-12-12",
+      "name": "연말 파티 초대",
+      "roles": {
+        "A": "직장 동료",
+        "B": "나"
+      },
+      "words": [
+        {
+          "en": "party",
+          "ko": "파티",
+          "ex": "The party starts at seven.",
+          "exKo": "파티는 7시에 시작해요.",
+          "emo": "🎉"
+        },
+        {
+          "en": "invite",
+          "ko": "초대하다",
+          "ex": "I want to invite you.",
+          "exKo": "당신을 초대하고 싶어요.",
+          "emo": "💌"
+        },
+        {
+          "en": "free",
+          "ko": "(시간이) 되는, 한가한",
+          "ex": "Are you free on Friday?",
+          "exKo": "금요일에 시간 괜찮아요?",
+          "emo": "🗓️"
+        },
+        {
+          "en": "plans",
+          "ko": "약속, 계획",
+          "ex": "Do you have plans tonight?",
+          "exKo": "오늘 밤에 약속 있어요?",
+          "emo": "📝"
+        },
+        {
+          "en": "guest",
+          "ko": "손님",
+          "ex": "We have ten guests tonight.",
+          "exKo": "오늘 밤 손님이 열 명이에요.",
+          "emo": "🙋"
+        },
+        {
+          "en": "bring",
+          "ko": "가져오다, 데려오다",
+          "ex": "Can I bring a friend?",
+          "exKo": "친구 데려가도 돼요?",
+          "emo": "🎁"
+        },
+        {
+          "en": "dessert",
+          "ko": "디저트, 후식",
+          "ex": "I'll bring dessert.",
+          "exKo": "디저트는 제가 가져갈게요.",
+          "emo": "🍰"
+        },
+        {
+          "en": "celebrate",
+          "ko": "축하하다, 기념하다",
+          "ex": "Let's celebrate the new year!",
+          "exKo": "같이 새해를 축하해요!",
+          "emo": "🥂"
+        },
+        {
+          "en": "cancel",
+          "ko": "취소하다",
+          "ex": "Sorry, I have to cancel.",
+          "exKo": "미안해요, 취소해야 해요.",
+          "emo": "❌"
+        },
+        {
+          "en": "holiday",
+          "ko": "휴일, 연휴",
+          "ex": "What are you doing for the holidays?",
+          "exKo": "연휴에 뭐 해요?",
+          "emo": "🎄"
+        }
+      ],
+      "dialog": [
+        {
+          "who": "A",
+          "en": "We're having a holiday party on Friday. I want you to come!",
+          "ko": "금요일에 연말 파티를 해요. 꼭 왔으면 좋겠어요!"
+        },
+        {
+          "who": "B",
+          "en": "Thanks for inviting me! What time?",
+          "ko": "초대해 줘서 고마워요! 몇 시예요?"
+        },
+        {
+          "who": "A",
+          "en": "At seven. Are you free?",
+          "ko": "7시요. 시간 괜찮아요?"
+        },
+        {
+          "who": "B",
+          "en": "Yes, I don't have any plans that night. Count me in!",
+          "ko": "네, 그날 밤엔 약속이 없어요. 저도 갈게요!"
+        },
+        {
+          "who": "A",
+          "en": "Great! Everyone's bringing something to eat.",
+          "ko": "좋아요! 다들 먹을 걸 하나씩 가져와요."
+        },
+        {
+          "who": "B",
+          "en": "Okay. Should I bring dessert?",
+          "ko": "알겠어요. 제가 디저트 가져갈까요?"
+        },
+        {
+          "who": "A",
+          "en": "Perfect. I'll text you my address.",
+          "ko": "딱 좋아요. 주소는 문자로 보낼게요."
+        },
+        {
+          "who": "B",
+          "en": "Thanks. See you on Friday!",
+          "ko": "고마워요. 금요일에 봐요!"
+        }
+      ]
     }
   ],
   "grammar": [
@@ -3486,6 +3609,59 @@
           "k": "비가 오면 우산 챙겨요."
         }
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "level": "A2",
+      "t": "want · ask + 사람 + to ~ (누가 ~해 주길 바라요)",
+      "s": "다른 사람에게 바라는 일이나 부탁한 일 말하기",
+      "b": "<b>want + 사람 + to + 동사원형</b> = (그 사람이) ~하면 좋겠어요<br>I want you to come. = 당신이 왔으면 좋겠어요.<br><b>ask + 사람 + to + 동사원형</b> = (그 사람에게) ~해 달라고 부탁해요<br>She asked me to bring dessert. = 그녀가 저한테 디저트를 가져와 달라고 했어요.<br>사람 자리에는 <b>me, you, him, her, them</b>을 써요: I want he to come (X)",
+      "ex": [
+        [
+          "I want you to meet my sister.",
+          "당신이 제 여동생을 만나 봤으면 좋겠어요."
+        ],
+        [
+          "My boss asked me to stay late.",
+          "상사가 저한테 늦게까지 남아 달라고 했어요."
+        ],
+        [
+          "Can you ask him to call me?",
+          "그 사람한테 저한테 전화해 달라고 해 줄래요?"
+        ]
+      ],
+      "qz": [
+        {
+          "q": "I want you ___ come to my party.",
+          "o": [
+            "to",
+            "for",
+            "at"
+          ],
+          "a": 0,
+          "k": "당신이 제 파티에 왔으면 좋겠어요."
+        },
+        {
+          "q": "She asked me to ___ some dessert.",
+          "o": [
+            "bringing",
+            "bring",
+            "brought"
+          ],
+          "a": 1,
+          "k": "그녀가 저한테 디저트를 좀 가져와 달라고 했어요."
+        },
+        {
+          "q": "I'd like ___ to meet my friend.",
+          "o": [
+            "your",
+            "yours",
+            "you"
+          ],
+          "a": 2,
+          "k": "제 친구를 소개해 드리고 싶어요."
+        }
+      ]
     }
   ],
   "expressions": [
@@ -3988,6 +4164,31 @@
         ],
         "a": 1
       }
+    },
+    {
+      "date": "2026-12-12",
+      "en": "Count me in!",
+      "ko": "저도 낄게요!",
+      "note": "누가 모임이나 계획을 말할 때 '저도 같이 할래요!' 하고 기쁘게 끼는 말이에요. 빠지고 싶을 때는 'Count me out.'이라고 해요.",
+      "ex": [
+        [
+          "A movie tonight? Count me in!",
+          "오늘 밤에 영화요? 저도 낄게요!"
+        ],
+        [
+          "We're getting pizza after work. — Count me in!",
+          "퇴근하고 피자 먹으러 가요. — 저도 갈래요!"
+        ]
+      ],
+      "quiz": {
+        "q": "친구가 주말 등산 계획을 말해요. '저도 낄게요!'라고 하려면?",
+        "o": [
+          "Put me inside!",
+          "Number me in!",
+          "Count me in!"
+        ],
+        "a": 2
+      }
     }
   ],
   "news": [
@@ -4105,6 +4306,11 @@
       "date": "2026-12-11",
       "title": "새 단원 '추운 날 이야기'",
       "body": "영하, 미끄러운, 장갑, 목도리, 따뜻하게 껴입다처럼 겨울에 꼭 쓰는 말을 배워요. 문법은 '눈이 오면 집에 있을 거예요'처럼 말하는 If ~예요. 단어장의 '약한 단어 복습' 버튼 아래에는 왜 복습하면 좋은지 짧은 안내도 넣었어요."
+    },
+    {
+      "date": "2026-12-12",
+      "title": "새 단원 '연말 파티 초대'",
+      "body": "초대하다, 시간이 되는, 약속, 디저트, 축하하다처럼 모임에 초대받고 답할 때 쓰는 말을 배워요. 문법은 'I want you to come.'처럼 다른 사람에게 바라는 일을 말하는 want · ask + 사람 + to ~예요."
     }
   ]
 }

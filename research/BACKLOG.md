@@ -5,10 +5,11 @@
 ## 후보 (우선순위 순)
 | 아이디어 | 근거·출처 | 크기 | 위험 |
 |---|---|---|---|
-| 회화 듣기에서 내 역할(B) 문장 가리기 → 떠올린 뒤 탭해서 확인 | Speak 말하기 드릴 (research/2026-10-28.md), Pimsleur 기대 원리 (research/2026-11-04.md), Rosetta Stone Milestone (research/2026-11-05.md), Duolingo Falstaff 통화 (research/2026-11-12.md), Glossika '따라 한 문장≠만든 문장' 비판 (research/2026-12-03.md), Speakly LIVE 상황 '대화 다시 만들기' (research/2026-12-04.md), Langua '막히면 모국어로' 도움 → 한국어 보고 떠올리기 (research/2026-12-11.md) | M | 낮음 |
+| 회화 듣기에서 내 역할(B) 문장 가리기 → 떠올린 뒤 탭해서 확인 | Speak 말하기 드릴 (research/2026-10-28.md), Pimsleur 기대 원리 (research/2026-11-04.md), Rosetta Stone Milestone (research/2026-11-05.md), Duolingo Falstaff 통화 (research/2026-11-12.md), Glossika '따라 한 문장≠만든 문장' 비판 (research/2026-12-03.md), Speakly LIVE 상황 '대화 다시 만들기' (research/2026-12-04.md), Langua '막히면 모국어로' 도움 → 한국어 보고 떠올리기 (research/2026-12-11.md), Babbel Everyday Conversations 한 역할 맡아 말하기 (research/2026-12-12.md) | M | 낮음 |
 | 회화 화면 '소리만 듣기' 토글 (영어·해석 모두 가리고 눌러서 확인, 저장 키 추가 없음) | Duolingo 초보자 통화 자막 켜기/끄기 (research/2026-12-11.md) | M | 낮음 |
 | 레슨 결과 화면에 '오늘 회화 대본 다시 보기' 버튼 (매일 단원만) | Duolingo Video Call Transcript (research/2026-12-11.md) | M | 낮음 |
-| 회화 줄 '3번 반복 듣기' 버튼 (줄 사이 짧은 쉼, 저장 키 추가 없음) | Glossika 반복 횟수 설정 (research/2026-12-03.md) | M | 낮음 |
+| 회화 줄 '3번 반복 듣기' 버튼 (줄 사이 짧은 쉼, 저장 키 추가 없음) | Glossika 반복 횟수 설정 (research/2026-12-03.md), Lingopie 자막 한 줄 반복 (research/2026-12-12.md) | M | 낮음 |
+| 회화 줄을 길게 누르면 그 줄만 천천히 듣기 (저장 키 추가 없음) | Lingopie 느리게 재생 (research/2026-12-12.md) | M | 낮음 |
 | 회화 전체 듣기에 '따라 말할 틈' 토글 (줄 사이 쉬는 시간, 기본 꺼짐) | Glossika 쉬는 시간 설정 (research/2026-12-03.md) | M | 낮음 |
 | 단어·문장 듣기 기본 속도 '천천히' 설정 (저장 키 추가) | Glossika 0.5~1.25배 속도 (research/2026-12-03.md) | M | 낮음 |
 | 말하기 인식 실패(소리 없음) 때 오답과 구분해 '잘 안 들렸어요 · 다시/넘어가기' 안내 | Jumpspeak·Falou 음성 인식 불만 (research/2026-11-27.md) | M | 낮음 |
@@ -40,7 +41,7 @@
 | 말하기 두 번 연속 안 되면 '천천히 듣기' 버튼 강조 | Jumpspeak 힌트 (research/2026-11-27.md) | M | 낮음 |
 | 주 1회 '이번 주 자주 틀린 단어 3개' 요약 카드 (저장 키 추가 없음) | Jumpspeak '실수 요약 없음' 불만 (research/2026-11-27.md) | M | 낮음 |
 | 레슨 안에서 틀린 단어를 끝나기 전에 한 번 더 출제 | Quizlet Learn 재시험 (research/2026-11-02.md), 산타 맞힐 때까지 복습 (research/2026-11-12.md) | M | 중간 |
-| 대화 전체 듣기 뒤 내용 확인 퀴즈 1문제 | Babbel 듣기→퀴즈 (research/2026-10-30.md), LingQ 질문 레슨 (research/2026-11-03.md) | M | 중간 |
+| 대화 전체 듣기 뒤 내용 확인 퀴즈 1문제 | Babbel 듣기→퀴즈 (research/2026-10-30.md), LingQ 질문 레슨 (research/2026-11-03.md), Babbel Audio Recap 듣기→퀴즈 (research/2026-12-12.md) | M | 중간 |
 | 예문 빈칸 채우기 문제 (그 단원 단어의 짧은 예문에서 단어 빼기) | Lingvist 문장 속 카드 (research/2026-11-01.md), Clozemaster 빈칸 문장·초보자 부담 비판 (research/2026-11-05.md) | M | 중간 |
 | 듣고 맞는 이모지 고르기 문제 (번역 없이 소리→그림, 기존 emo 사용) | Rosetta Stone 그림 연결 (research/2026-11-05.md) | M | 중간 |
 | 새 레슨 중간에 '복습할 때가 된 단어' 1~2개 섞기 | Clozemaster Play 모드 (research/2026-11-05.md) | M | 중간 |
@@ -98,3 +99,4 @@
 | 2026-12-03 | Glossika 문장 반복 횟수·속도·쉬는 시간 설정과 '설명 없는 반복' 비판, FluentU 누르는 자막·수동적 학습 비판 — 듣기 반복량 조절·맥락 속 단어 확인 관점 |
 | 2026-12-10 | EWA 영상·책 속 단어·간격 반복·광고/구독 불만, Hello English 무료 대량 레슨·오프라인·사전·뉴스 연습·버그 비판 — 장면 속 단어·기능 수 대 안정성 관점 (본문 접속 차단으로 검색 결과만 사용) |
 | 2026-12-11 | Langua 막히면 모국어로·대화 뒤 플래시카드·음성 인식/가격 불만, Duolingo Max Roleplay·Video Call 자막·Push-To-Talk·대본·통화 뒤 피드백 — 말하다 막힌 초보자 돕기·대화 뒤 정리 관점 (본문 접속 차단으로 검색 결과만 사용) |
+| 2026-12-12 | Lingopie 자막 한 줄 반복·느리게 재생·누르는 자막·'복습 반복적' 비판, Babbel Everyday Conversations 한 역할 맡아 말하기·Audio Recap — 한 문장 반복 듣기·대화 속 내 역할 말하기 관점 (본문 접속 차단으로 검색 결과만 사용) |

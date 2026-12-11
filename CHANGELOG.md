@@ -1,5 +1,12 @@
 # 변경 기록
 
+## 2026-12-12
+- 새 단원 '연말 파티 초대' (party, invite, free, plans, guest, bring, dessert, celebrate, cancel, holiday 10단어 + 동료가 금요일 연말 파티에 초대하고 디저트를 가져가기로 하는 대화)
+- 문법 41과 'want · ask + 사람 + to ~ (누가 ~해 주길 바라요)', 오늘의 표현 'Count me in!'
+- 기능 변경 없음 (S·낮은 위험 후보가 아직 앞선 M 작업에 묶여 있어 콘텐츠만 추가)
+- 다듬기: 최근 3일(택시·영화관·추운 날) 다시 확인, 고칠 곳 없음
+- 리서치: Lingopie 한 줄 반복·느리게 듣기, Babbel Everyday Conversations·Audio Recap (`research/2026-12-12.md`)
+
 ## 2026-12-11
 - 새 단원 '추운 날 이야기' (freezing, chilly, below zero, weather forecast, slippery, gloves, scarf, boots, heater, bundle up 10단어 + 눈 소식에 친구가 장갑을 빌려주는 대화)
 - 문법 40과 'If ~ (만약 ~하면)', 오늘의 표현 'Stay warm!'
