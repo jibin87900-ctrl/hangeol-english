@@ -2445,7 +2445,7 @@
           "en": "invite",
           "ko": "초대하다",
           "ex": "I want to invite you.",
-          "exKo": "당신을 초대하고 싶어요.",
+          "exKo": "꼭 초대하고 싶어요.",
           "emo": "💌"
         },
         {
@@ -2545,6 +2545,129 @@
           "who": "B",
           "en": "Thanks. See you on Friday!",
           "ko": "고마워요. 금요일에 봐요!"
+        }
+      ]
+    },
+    {
+      "id": "d20261213",
+      "date": "2026-12-13",
+      "name": "집안일 나누기",
+      "roles": {
+        "A": "룸메이트",
+        "B": "나"
+      },
+      "words": [
+        {
+          "en": "chores",
+          "ko": "집안일",
+          "ex": "Let's split the chores.",
+          "exKo": "집안일 나눠서 해요.",
+          "emo": "🏠"
+        },
+        {
+          "en": "do the dishes",
+          "ko": "설거지하다",
+          "ex": "I'll do the dishes tonight.",
+          "exKo": "오늘 밤엔 제가 설거지할게요.",
+          "emo": "🍽️"
+        },
+        {
+          "en": "laundry",
+          "ko": "빨래",
+          "ex": "I need to do laundry.",
+          "exKo": "빨래해야 해요.",
+          "emo": "🧺"
+        },
+        {
+          "en": "trash",
+          "ko": "쓰레기",
+          "ex": "Can you take out the trash?",
+          "exKo": "쓰레기 좀 버려 줄래요?",
+          "emo": "🚮"
+        },
+        {
+          "en": "sweep",
+          "ko": "쓸다",
+          "ex": "I'll sweep the floor.",
+          "exKo": "바닥은 제가 쓸게요.",
+          "emo": "🧹"
+        },
+        {
+          "en": "messy",
+          "ko": "지저분한, 어질러진",
+          "ex": "My room is so messy.",
+          "exKo": "제 방이 너무 지저분해요.",
+          "emo": "🌪️"
+        },
+        {
+          "en": "wipe",
+          "ko": "닦다",
+          "ex": "Please wipe the table.",
+          "exKo": "식탁 좀 닦아 주세요.",
+          "emo": "🧽"
+        },
+        {
+          "en": "fold",
+          "ko": "개다, 접다",
+          "ex": "I'll fold the clothes.",
+          "exKo": "옷은 제가 갤게요.",
+          "emo": "👕"
+        },
+        {
+          "en": "clean up",
+          "ko": "치우다, 정리하다",
+          "ex": "Let's clean up the kitchen.",
+          "exKo": "부엌 좀 치워요.",
+          "emo": "🧼"
+        },
+        {
+          "en": "full",
+          "ko": "꽉 찬, 가득한",
+          "ex": "The trash can is full.",
+          "exKo": "쓰레기통이 꽉 찼어요.",
+          "emo": "🗑️"
+        }
+      ],
+      "dialog": [
+        {
+          "who": "A",
+          "en": "The kitchen is really messy. Can we clean up together?",
+          "ko": "부엌이 정말 지저분해요. 같이 치울까요?"
+        },
+        {
+          "who": "B",
+          "en": "Sure. I've already done the laundry.",
+          "ko": "좋아요. 저는 빨래는 벌써 했어요."
+        },
+        {
+          "who": "A",
+          "en": "Thanks! Have you taken out the trash yet?",
+          "ko": "고마워요! 쓰레기는 벌써 버렸어요?"
+        },
+        {
+          "who": "B",
+          "en": "Not yet. I'll do it now. Oh, it's really full!",
+          "ko": "아직이요. 지금 할게요. 어, 꽉 찼네요!"
+        },
+        {
+          "who": "A",
+          "en": "Then I'll sweep the floor. Can you wipe the table?",
+          "ko": "그럼 저는 바닥을 쓸게요. 식탁 좀 닦아 줄래요?"
+        },
+        {
+          "who": "B",
+          "en": "No problem. Who's doing the dishes tonight?",
+          "ko": "그럼요. 오늘 밤 설거지는 누가 해요?"
+        },
+        {
+          "who": "A",
+          "en": "Me. I'll do them after dinner.",
+          "ko": "제가요. 저녁 먹고 할게요."
+        },
+        {
+          "who": "B",
+          "en": "Sounds good. Let's split the chores like this every week.",
+          "ko": "좋아요. 매주 이렇게 집안일 나눠서 해요."
         }
       ]
     }
@@ -3662,6 +3785,59 @@
           "k": "제 친구를 소개해 드리고 싶어요."
         }
       ]
+    },
+    {
+      "date": "2026-12-13",
+      "level": "A2",
+      "t": "already · yet (벌써 했어요, 아직 안 했어요)",
+      "s": "이미 끝낸 일과 아직 안 한 일 말하기",
+      "b": "<b>have/has + 과거분사</b> = (지금까지) ~했어요<br>I've already done the dishes. = 설거지는 벌써 했어요. (I've = I have)<br><b>already</b> = 벌써, 이미 → have와 과거분사 사이에 써요<br><b>yet</b> = 아직, 벌써 → 질문이나 부정문 끝에 써요<br>Have you eaten yet? = 벌써 먹었어요?<br>I haven't eaten yet. = 아직 안 먹었어요.<br>짧게 대답할 때는 <b>Not yet.</b> (아직이요.)",
+      "ex": [
+        [
+          "I've already cleaned my room.",
+          "제 방은 벌써 치웠어요."
+        ],
+        [
+          "Have you done the laundry yet?",
+          "빨래 벌써 했어요?"
+        ],
+        [
+          "She hasn't called me yet.",
+          "그녀가 아직 저한테 전화 안 했어요."
+        ]
+      ],
+      "qz": [
+        {
+          "q": "I've ___ done the dishes.",
+          "o": [
+            "already",
+            "yet",
+            "ago"
+          ],
+          "a": 0,
+          "k": "설거지는 벌써 했어요."
+        },
+        {
+          "q": "I haven't eaten lunch ___.",
+          "o": [
+            "already",
+            "yet",
+            "ago"
+          ],
+          "a": 1,
+          "k": "아직 점심 안 먹었어요."
+        },
+        {
+          "q": "Have you ___ the laundry yet?",
+          "o": [
+            "do",
+            "did",
+            "done"
+          ],
+          "a": 2,
+          "k": "빨래 벌써 했어요?"
+        }
+      ]
     }
   ],
   "expressions": [
@@ -4189,6 +4365,31 @@
         ],
         "a": 2
       }
+    },
+    {
+      "date": "2026-12-13",
+      "en": "I'll take care of it.",
+      "ko": "제가 할게요. / 제가 처리할게요.",
+      "note": "해야 할 일이 생겼을 때 '그건 제가 맡을게요' 하고 나서는 말이에요. 집안일뿐 아니라 회사에서도 자주 써요.",
+      "ex": [
+        [
+          "The trash is full. — I'll take care of it.",
+          "쓰레기통이 꽉 찼어요. — 제가 처리할게요."
+        ],
+        [
+          "Don't worry. I'll take care of it.",
+          "걱정 마요. 제가 알아서 할게요."
+        ]
+      ],
+      "quiz": {
+        "q": "룸메이트가 '쓰레기통이 꽉 찼네요'라고 해요. '제가 할게요'라고 나서려면?",
+        "o": [
+          "I'll take it care.",
+          "I'll take care of it.",
+          "I'm caring it."
+        ],
+        "a": 1
+      }
     }
   ],
   "news": [
@@ -4311,6 +4512,11 @@
       "date": "2026-12-12",
       "title": "새 단원 '연말 파티 초대'",
       "body": "초대하다, 시간이 되는, 약속, 디저트, 축하하다처럼 모임에 초대받고 답할 때 쓰는 말을 배워요. 문법은 'I want you to come.'처럼 다른 사람에게 바라는 일을 말하는 want · ask + 사람 + to ~예요."
+    },
+    {
+      "date": "2026-12-13",
+      "title": "새 단원 '집안일 나누기'",
+      "body": "설거지하다, 빨래, 쓰레기, 닦다, 지저분한처럼 함께 사는 사람과 집안일을 나눌 때 쓰는 말을 배워요. 문법은 'I've already done the laundry.'처럼 벌써 한 일과 아직 안 한 일을 말하는 already · yet이에요."
     }
   ]
 }

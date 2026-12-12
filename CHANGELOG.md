@@ -1,5 +1,12 @@
 # 변경 기록
 
+## 2026-12-13
+- 새 단원 '집안일 나누기' (chores, do the dishes, laundry, trash, sweep, messy, wipe, fold, clean up, full 10단어 + 룸메이트와 부엌을 치우며 집안일을 나누는 대화)
+- 문법 42과 'already · yet (벌써 했어요, 아직 안 했어요)', 오늘의 표현 'I'll take care of it.'
+- 기능 변경 없음 (S·낮은 위험 후보가 아직 앞선 M 작업에 묶여 있어 콘텐츠만 추가)
+- 다듬기: 최근 3일(영화관·추운 날·연말 파티) 다시 확인 — 'invite' 예문 해석 '당신을 초대하고 싶어요.'를 더 자연스러운 '꼭 초대하고 싶어요.'로
+- 리서치: ELSA Speak 소리별 색 피드백, Memrise 목적별 복습·원어민 영상 (`research/2026-12-13.md`)
+
 ## 2026-12-12
 - 새 단원 '연말 파티 초대' (party, invite, free, plans, guest, bring, dessert, celebrate, cancel, holiday 10단어 + 동료가 금요일 연말 파티에 초대하고 디저트를 가져가기로 하는 대화)
 - 문법 41과 'want · ask + 사람 + to ~ (누가 ~해 주길 바라요)', 오늘의 표현 'Count me in!'
