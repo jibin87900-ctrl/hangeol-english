@@ -120,6 +120,10 @@ async function runNode(id) {
   check(w.__hg.S.nodes[id], "단계 완료가 저장되지 않음: " + id);
   if (id.endsWith("-l1")) check(d.querySelector("#ls-in .miss-list .miss-item"), "결과 화면에 틀린 단어 목록이 없음: " + id);
   if (id.endsWith("-l1")) check(d.querySelector("#ls-in .key-word .kw-txt .en")?.textContent, "결과 화면에 '오늘 꼭 기억할 단어'가 없음: " + id);
+  if (d.querySelector("#ls-in .streak-up")) {
+    const mile = w.eval("STREAK_MILE[" + w.__hg.S.streak + "]");
+    check(!!d.querySelector("#ls-in .streak-mile") === !!mile, "연속 기록 기념 문구 표시가 맞지 않음: " + id);
+  }
   click($("#ls-main"), "결과 화면 계속");
   await sleep(3);
   check($("#lesson").hidden, "레슨 화면이 닫히지 않음: " + id);

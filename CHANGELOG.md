@@ -1,5 +1,12 @@
 # 변경 기록
 
+## 2026-12-14
+- 새 단원 '도서관에서' (library card, librarian, shelf, novel, due date, renew, late fee, quiet, study room, bring back 10단어 + 사서에게 소설 위치를 묻고 책을 빌리는 대화)
+- 문법 43과 'Can you tell me where ~? (어디 있는지 알려 줄래요?)', 오늘의 표현 'Could you point me to ~?'
+- 레슨 결과 화면에 연속 기록 기념일(3·7·14·30·50·100·200·365일) 축하 문구 (BACKLOG S·낮음) · 점검 항목 추가 · 캐시 v18
+- 다듬기: 최근 3일(연말 파티·집안일·도서관) 다시 확인, 고칠 곳 없음
+- 리서치: Speak 겨울 업데이트·리뷰, Cake 역할 바꾸기·My Sentences (`research/2026-12-14.md`)
+
 ## 2026-12-13
 - 새 단원 '집안일 나누기' (chores, do the dishes, laundry, trash, sweep, messy, wipe, fold, clean up, full 10단어 + 룸메이트와 부엌을 치우며 집안일을 나누는 대화)
 - 문법 42과 'already · yet (벌써 했어요, 아직 안 했어요)', 오늘의 표현 'I'll take care of it.'
