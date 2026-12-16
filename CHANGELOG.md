@@ -1,5 +1,12 @@
 # 변경 기록
 
+## 2026-12-17
+- 새 단원 '집 보러 가기' (rent, landlord, bedroom, furnished, utilities, lease, pets, parking spot, closet, move out 10단어 + 집주인과 방·월세·반려동물·계약을 묻는 대화)
+- 문법 44과 'because · so (왜냐하면, 그래서)', 오늘의 표현 'That works for me.'
+- 기능 변경 없음 (S·낮은 위험 후보가 아직 앞선 M 작업에 묶여 있어 콘텐츠만 추가)
+- 다듬기: 최근 3일(연말 파티·집안일·도서관) 다시 확인, 고칠 곳 없음
+- 리서치: LingoDeer 복습 탭·Test Out, Mondly 주간 퀴즈·챗봇 (`research/2026-12-17.md`)
+
 ## 2026-12-14
 - 새 단원 '도서관에서' (library card, librarian, shelf, novel, due date, renew, late fee, quiet, study room, bring back 10단어 + 사서에게 소설 위치를 묻고 책을 빌리는 대화)
 - 문법 43과 'Can you tell me where ~? (어디 있는지 알려 줄래요?)', 오늘의 표현 'Could you point me to ~?'

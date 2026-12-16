@@ -23,7 +23,7 @@
 | 약한 단어 복습에서 최근 연달아 2번 맞힌 단어는 뒤로 (저장 키 추가 없음) | Anki FSRS·SM-2 'Ease Hell' (research/2026-11-13.md) | M | 낮음 |
 | 문법 퀴즈에 '왜 이 답인지' 한 줄 설명 (qz[].why 선택 필드) | Duolingo Explain My Answer (research/2026-11-02.md) | M | 낮음 |
 | 위 'B 문장 가리기'에 막힐 때 '첫 단어 힌트' 버튼 | Duolingo Falstaff 표현 제안 (research/2026-11-12.md), Jumpspeak 막히면 힌트 (research/2026-11-27.md), Talkpal '초보자에게 대화 중 도움 부족' 불만 (research/2026-12-04.md) | M | 낮음 |
-| 문법 탭에 '문법 카드' 목록 (끝낸 과의 제목·핵심 한 줄·예문 1개, 저장 키 추가 없음) | LingoDeer 지식 카드 (research/2026-11-04.md) | M | 낮음 |
+| 문법 탭에 '문법 카드' 목록 (끝낸 과의 제목·핵심 한 줄·예문 1개, 저장 키 추가 없음) | LingoDeer 지식 카드 (research/2026-11-04.md), LingoDeer REVIEW 탭 Knowledge Cards (research/2026-12-17.md) | M | 낮음 |
 | 문법 탭에서 끝낸 과 '다시 풀기' (퀴즈 3문제만, 저장 키 추가 없음) | Busuu Grammar Review (research/2026-11-18.md) | M | 낮음 |
 | 문법 퀴즈를 틀린 과를 기억해 문법 탭 위에 '다시 풀어 볼까요?' 카드 (저장 키 추가) | Busuu Mistake Repair (research/2026-11-18.md) | M | 낮음 |
 | 지난 매일 단원 대화를 단원 목록에서 바로 다시 듣기 | Pimsleur '지난 대화 찾기 어렵다' 불만 (research/2026-11-04.md) | M | 낮음 |
@@ -31,11 +31,11 @@
 | 오늘의 표현 따라 말하기(마이크) 버튼 | Cake 표현 말하기 (research/2026-10-29.md) | M | 낮음 |
 | 회화 대화 줄의 단어를 눌러 뜻 보기·단어장에 담기 | Praktika 단어 저장 (research/2026-10-31.md), Beelinguapp 길게 눌러 뜻 보기 (research/2026-11-06.md), FluentU 누르면 뜻 나오는 자막 (research/2026-12-03.md) | M | 낮음 |
 | 매일 단원에 '나의 시점으로 다시 보기' 요약 1~2문장 (retell 선택 필드) | LingQ Mini Stories 다시 말하기 (research/2026-11-03.md) | M | 낮음 |
-| '5분 빠른 복습' 버튼 (시간 표시, 5분 뒤 자연스럽게 끝내기) | Drops 5분 세션 (research/2026-11-03.md), Memrise Speed Review (research/2026-12-13.md) |
+| '5분 빠른 복습' 버튼 (시간 표시, 5분 뒤 자연스럽게 끝내기) | Drops 5분 세션 (research/2026-11-03.md), Memrise Speed Review (research/2026-12-13.md), LingoDeer 5-Min Quiz (research/2026-12-17.md) |
 | 단어장에 '말하기만 복습' 버튼 (약한 단어로 따라 말하기 문제만, 저장 키 추가 없음) | Memrise 목적별 복습 세션 (research/2026-12-13.md) | M | 낮음 |
 | 지난 표현으로 복습 퀴즈 (주 1회 3문제 등) | Cake 반복 퀴즈 (research/2026-10-29.md) | M | 낮음 |
 | 단어장에서 단어에 내 메모 달기 (저장 키 추가) | 말해보카 '번역 직접 수정' (research/2026-10-29.md) | M | 낮음 |
-| 주 1회 '이번 주 복습' (이번 주 매일 단원 단어 10문제, 빠진 날 있어도 열림) | Mondly 주간 퀴즈 (research/2026-11-01.md) | M | 낮음 |
+| 주 1회 '이번 주 복습' (이번 주 매일 단원 단어 10문제, 빠진 날 있어도 열림) | Mondly 주간 퀴즈 (research/2026-11-01.md), Mondly Daily→Weekly→Monthly 구조 (research/2026-12-17.md) | M | 낮음 |
 | 단어 카드 뒤집기 연습 모드 (단어장에서, '몰라요/알아요' 두 버튼만) | 자유 복습 수요, Anki Again/Good 권장 (research/2026-11-13.md) | M | 낮음 |
 | 약한 단어 복습에서 많이 틀린 단어를 먼저·더 자주 | Busuu 리뷰 장점 (research/2026-10-27.md) | M | 낮음 |
 | 약한 단어 복습에서 숙련도+마지막 본 날로 '복습할 때가 된 단어' 우선 (저장 키 추가 없음) | Babbel 간격 반복 (research/2026-10-30.md) | M | 낮음 |
@@ -55,6 +55,7 @@
 | 기본 단원 레슨에서 이미 아는 단어 '알아요'로 빼기 (단어장엔 남김, 저장 키 추가) | Drops 위로 밀어 건너뛰기 (research/2026-11-03.md) | M | 중간 |
 | 매일 단원에 문화 팁 한 줄 (tip 선택 필드, 회화 화면 아래) | Mango 문화 노트 (research/2026-11-06.md) | M | 낮음 |
 | 말하기 채점에서 틀린 단어 하나만 짚어 주기 ('중요한 피드백만') | Duolingo 초보자 통화 원칙 (research/2026-11-12.md), Loora 핵심 한 가지 (research/2026-11-18.md), Tandem 교정 빈도 설정 (research/2026-11-26.md), Talkpal '응원 위주 피드백' 비판 (research/2026-12-04.md) | M | 중간 |
+| 기본 단원 '알고 있어요? 건너뛰기 퀴즈' (5문제 다 맞히면 단원 완료, 저장 키 추가) | LingoDeer Test Out (research/2026-12-17.md) | M | 중간 |
 | 첫 실행 때 1분 수준 확인으로 시작 단원 추천 | 산타 짧은 진단 (research/2026-11-12.md) | L | 중간 |
 | 영어·한국어 대응 부분 색깔 맞춤 | Mango 색깔 맞춤·직역 보기 (research/2026-11-06.md) | L | 중간 |
 | 내 목소리 녹음 후 원래 발음과 번갈아 듣기 | Speak 녹음 비교 (research/2026-10-28.md) | L | 중간 |
@@ -62,6 +63,8 @@
 | 주간 리그·랭킹 (혼자 쓰는 앱이라 과거 나와 경쟁 형태) | 동기 부여 | L | 중간 |
 
 ## 완료
+- 2026-12-17 (원칙) 자유 대화 AI 대신 짧고 자연스러운 대본 연습 유지 — 서버·API 없이 (Mondly 챗봇 '대본 밖 말에 약함' 비판, research/2026-12-17.md)
+- 2026-12-17 (원칙) 매일 문법의 문장 틀을 그날 회화에 한 번 이상 넣는다 (LingoDeer '말할 기회 부족' 평, research/2026-12-17.md)
 - 2026-12-14 레슨 결과 화면에 연속 기록 기념일(3·7·14·30·50·100·200·365일) 축하 문구 (저장 키 추가 없음) (Speak milestone 축하, research/2026-12-14.md)
 - 2026-12-14 (원칙) 매일 단원 주제와 대화 첫 줄 패턴이 최근 7일과 겹치지 않게 쓴다 (Speak·Praktika '반복적인 상황' 불만, research/2026-12-14.md)
 - 2026-12-11 단어장 '약한 단어 복습' 버튼 아래 '잊어버리기 전에 다시 보면 더 오래 기억해요' 한 줄 안내 (EWA 간격 반복 설명, research/2026-12-10.md)
@@ -108,3 +111,4 @@
 | 2026-12-12 | Lingopie 자막 한 줄 반복·느리게 재생·누르는 자막·'복습 반복적' 비판, Babbel Everyday Conversations 한 역할 맡아 말하기·Audio Recap — 한 문장 반복 듣기·대화 속 내 역할 말하기 관점 (본문 접속 차단으로 검색 결과만 사용) |
 | 2026-12-13 | ELSA Speak 소리별 색 피드백·강세 연습·음성 인식/설명 부족 불만, Memrise 목적별 복습 세션·원어민 영상·무료 제한 — 말하기 결과에서 틀린 곳 짚기·복습 고르기 관점 (본문 접속 차단으로 검색 결과만 사용) |
 | 2026-12-14 | Speak 겨울 업데이트(Speak Level·스트릭 기념일·짧은 어휘 세션)·AI Tutor Calls·'레벨 오를수록 반복적' 리뷰, Cake 역할 바꾸기·My Sentences·'스스로 말할 시간 부족' 비판 — 꾸준함 보상·대화 다시 쓰기 관점 (본문 접속 차단으로 검색 결과만 사용) |
+| 2026-12-17 | LingoDeer REVIEW 탭(Flashcards·Knowledge Cards·5-Min Quiz)·Test Out·'말할 기회 부족' 평, Mondly Daily→Weekly→Monthly 구조·챗봇 '대본 밖 말에 약함' 비판 — 배운 것 모아 다시 꺼내기·건너뛰기·대본 연습 관점 (본문 접속 차단으로 검색 결과만 사용) |

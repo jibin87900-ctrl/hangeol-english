@@ -2793,6 +2793,124 @@
           "ko": "네, 책 한 권에 하루 25센트예요."
         }
       ]
+    },
+    {
+      "id": "d20261217",
+      "date": "2026-12-17",
+      "name": "집 보러 가기",
+      "roles": {
+        "A": "집주인",
+        "B": "나"
+      },
+      "words": [
+        {
+          "en": "rent",
+          "ko": "월세, 집세",
+          "ex": "How much is the rent?",
+          "exKo": "월세가 얼마예요?",
+          "emo": "💵"
+        },
+        {
+          "en": "landlord",
+          "ko": "집주인",
+          "ex": "The landlord lives downstairs.",
+          "exKo": "집주인은 아래층에 살아요.",
+          "emo": "🧑‍💼"
+        },
+        {
+          "en": "bedroom",
+          "ko": "침실, 방",
+          "ex": "It has two bedrooms.",
+          "exKo": "방이 두 개 있어요.",
+          "emo": "🛏️"
+        },
+        {
+          "en": "furnished",
+          "ko": "가구가 딸린",
+          "ex": "Is the apartment furnished?",
+          "exKo": "그 집은 가구가 딸려 있어요?",
+          "emo": "🛋️"
+        },
+        {
+          "en": "utilities",
+          "ko": "공과금 (전기·수도·가스)",
+          "ex": "Utilities are not included.",
+          "exKo": "공과금은 포함이 안 돼요.",
+          "emo": "💡"
+        },
+        {
+          "en": "lease",
+          "ko": "임대 계약",
+          "ex": "The lease is for one year.",
+          "exKo": "계약 기간은 1년이에요.",
+          "emo": "📄"
+        },
+        {
+          "en": "pets",
+          "ko": "반려동물",
+          "ex": "Are pets allowed here?",
+          "exKo": "여기 반려동물 키워도 돼요?",
+          "emo": "🐶"
+        },
+        {
+          "en": "parking spot",
+          "ko": "주차 자리",
+          "ex": "Is there a parking spot?",
+          "exKo": "주차 자리가 있어요?",
+          "emo": "🅿️"
+        },
+        {
+          "en": "closet",
+          "ko": "붙박이장, 옷장",
+          "ex": "The closet is really big.",
+          "exKo": "옷장이 정말 커요.",
+          "emo": "🚪"
+        },
+        {
+          "en": "move out",
+          "ko": "이사 나가다",
+          "ex": "I move out next month.",
+          "exKo": "다음 달에 이사 나가요.",
+          "emo": "📦"
+        }
+      ],
+      "dialog": [
+        {
+          "who": "B",
+          "en": "Hi, I'm here to see the apartment.",
+          "ko": "안녕하세요, 집 보러 왔어요."
+        },
+        {
+          "who": "A",
+          "en": "Come on in. This is the bedroom. It has a big closet.",
+          "ko": "들어오세요. 여기가 침실이에요. 옷장이 커요."
+        },
+        {
+          "who": "B",
+          "en": "I like it because it's sunny. How much is the rent?",
+          "ko": "햇빛이 잘 들어서 마음에 들어요. 월세가 얼마예요?"
+        },
+        {
+          "who": "A",
+          "en": "It's 1,200 dollars a month. Utilities are extra.",
+          "ko": "한 달에 1,200달러예요. 공과금은 따로 내요."
+        },
+        {
+          "who": "B",
+          "en": "I have a small dog. Are pets okay?",
+          "ko": "작은 강아지가 있어요. 반려동물 괜찮아요?"
+        },
+        {
+          "who": "A",
+          "en": "Small pets are fine. The lease is for one year.",
+          "ko": "작은 반려동물은 괜찮아요. 계약은 1년이에요."
+        },
+        {
+          "who": "B",
+          "en": "Great. I'm moving out this month, so the timing is perfect.",
+          "ko": "좋아요. 이번 달에 지금 집에서 이사 나가서 시기가 딱 맞아요."
+        }
+      ]
     }
   ],
   "grammar": [
@@ -4014,6 +4132,59 @@
           "k": "소설이 어디 있는지 알려 줄 수 있어요?"
         }
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "level": "A2",
+      "t": "because · so (왜냐하면, 그래서)",
+      "s": "이유와 결과를 한 문장으로 이어 말하기",
+      "b": "<b>because</b> + 이유 = ~해서, ~때문에<br>I like it because it's quiet. = 조용해서 마음에 들어요.<br><b>so</b> + 결과 = 그래서 ~해요<br>It's quiet, so I like it. = 조용해요. 그래서 마음에 들어요.<br>because 뒤에는 <b>이유</b>, so 뒤에는 <b>결과</b>가 와요.<br>Why? 질문에는 <b>Because ~.</b>로 짧게 대답할 수 있어요.",
+      "ex": [
+        [
+          "I'm moving because my lease ends.",
+          "계약이 끝나서 이사해요."
+        ],
+        [
+          "The rent is high, so I need a roommate.",
+          "월세가 비싸서 룸메이트가 필요해요."
+        ],
+        [
+          "Why do you like it? — Because it's sunny.",
+          "왜 마음에 들어요? — 햇빛이 잘 들어서요."
+        ]
+      ],
+      "qz": [
+        {
+          "q": "I like this apartment ___ it's quiet.",
+          "o": [
+            "because",
+            "so",
+            "but"
+          ],
+          "a": 0,
+          "k": "조용해서 이 집이 마음에 들어요."
+        },
+        {
+          "q": "It was raining, ___ I took a taxi.",
+          "o": [
+            "because",
+            "so",
+            "if"
+          ],
+          "a": 1,
+          "k": "비가 와서 택시를 탔어요."
+        },
+        {
+          "q": "Why are you tired? — ___ I worked late.",
+          "o": [
+            "So",
+            "Because",
+            "And"
+          ],
+          "a": 1,
+          "k": "왜 피곤해요? — 늦게까지 일해서요."
+        }
+      ]
     }
   ],
   "expressions": [
@@ -4591,6 +4762,31 @@
         ],
         "a": 0
       }
+    },
+    {
+      "date": "2026-12-17",
+      "en": "That works for me.",
+      "ko": "저는 좋아요. / 저는 괜찮아요.",
+      "note": "약속 시간이나 조건을 듣고 '그거면 저도 괜찮아요' 하고 받아들일 때 써요. 친구 사이에도, 일할 때도 자주 써요.",
+      "ex": [
+        [
+          "How about Saturday at ten? — That works for me.",
+          "토요일 10시 어때요? — 저는 좋아요."
+        ],
+        [
+          "We can meet after lunch. — That works for me.",
+          "점심 먹고 만나도 돼요. — 저는 괜찮아요."
+        ]
+      ],
+      "quiz": {
+        "q": "집주인이 '토요일에 집 보러 오실래요?'라고 해요. '저는 좋아요'라고 하려면?",
+        "o": [
+          "That works for me.",
+          "That is working me.",
+          "It works me well."
+        ],
+        "a": 0
+      }
     }
   ],
   "news": [
@@ -4723,6 +4919,11 @@
       "date": "2026-12-14",
       "title": "새 단원 '도서관에서'",
       "body": "회원증, 사서, 반납일, 연장하다, 연체료처럼 도서관에서 책을 빌리고 돌려줄 때 쓰는 말을 배워요. 문법은 'Can you tell me where the restroom is?'처럼 공손하게 위치를 묻는 방법이에요. 그리고 연속 3일·7일·30일처럼 기념할 날에는 결과 화면에서 특별한 축하 문구가 나와요."
+    },
+    {
+      "date": "2026-12-17",
+      "title": "새 단원 '집 보러 가기'",
+      "body": "월세, 집주인, 공과금, 계약, 반려동물처럼 살 집을 보러 가서 묻고 답할 때 쓰는 말을 배워요. 문법은 'I like it because it's quiet.'처럼 이유와 결과를 이어 말하는 because · so예요."
     }
   ]
 }
