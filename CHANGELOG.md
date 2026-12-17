@@ -1,5 +1,12 @@
 # 변경 기록
 
+## 2026-12-18
+- 새 단원 '집에서 요리하기' (recipe, ingredients, chop, boil, stir, pan, smell, taste, salt, leftovers 10단어 + 친구와 파스타를 만들며 순서대로 요리하는 대화)
+- 문법 45과 'First · Then · After that (순서대로 말하기)', 오늘의 표현 'Help yourself.'
+- 기능 변경 없음 (S·낮은 위험 후보가 아직 앞선 M 작업에 묶여 있어 콘텐츠만 추가)
+- 다듬기: 최근 3일(집안일·도서관·집 보러 가기) 다시 확인 — 'move out' 예문 'I move out next month.'를 더 자연스러운 'I have to move out next month.'(다음 달에 이사 나가야 해요)로, already·yet 예문 해석 '그녀가'를 '그 친구가'로
+- 리서치: Praktika 모국어 모드·초보자 불만, 말해보카 망각 곡선 복습·진단 (`research/2026-12-18.md`)
+
 ## 2026-12-17
 - 새 단원 '집 보러 가기' (rent, landlord, bedroom, furnished, utilities, lease, pets, parking spot, closet, move out 10단어 + 집주인과 방·월세·반려동물·계약을 묻는 대화)
 - 문법 44과 'because · so (왜냐하면, 그래서)', 오늘의 표현 'That works for me.'

@@ -2869,8 +2869,8 @@
         {
           "en": "move out",
           "ko": "이사 나가다",
-          "ex": "I move out next month.",
-          "exKo": "다음 달에 이사 나가요.",
+          "ex": "I have to move out next month.",
+          "exKo": "다음 달에 이사 나가야 해요.",
           "emo": "📦"
         }
       ],
@@ -2909,6 +2909,129 @@
           "who": "B",
           "en": "Great. I'm moving out this month, so the timing is perfect.",
           "ko": "좋아요. 이번 달에 지금 집에서 이사 나가서 시기가 딱 맞아요."
+        }
+      ]
+    },
+    {
+      "id": "d20261218",
+      "date": "2026-12-18",
+      "name": "집에서 요리하기",
+      "roles": {
+        "A": "친구",
+        "B": "나"
+      },
+      "words": [
+        {
+          "en": "recipe",
+          "ko": "레시피, 조리법",
+          "ex": "Can you send me the recipe?",
+          "exKo": "레시피 좀 보내 줄래요?",
+          "emo": "📝"
+        },
+        {
+          "en": "ingredients",
+          "ko": "재료",
+          "ex": "We have all the ingredients.",
+          "exKo": "재료는 다 있어요.",
+          "emo": "🧺"
+        },
+        {
+          "en": "chop",
+          "ko": "잘게 썰다",
+          "ex": "Chop the onion into small pieces.",
+          "exKo": "양파를 작게 썰어 주세요.",
+          "emo": "🔪"
+        },
+        {
+          "en": "boil",
+          "ko": "끓이다, 삶다",
+          "ex": "Boil some water for the pasta.",
+          "exKo": "파스타 삶을 물을 끓여 주세요.",
+          "emo": "♨️"
+        },
+        {
+          "en": "stir",
+          "ko": "젓다",
+          "ex": "Stir it slowly.",
+          "exKo": "천천히 저어 주세요.",
+          "emo": "🥄"
+        },
+        {
+          "en": "pan",
+          "ko": "프라이팬",
+          "ex": "The pan is really hot.",
+          "exKo": "프라이팬이 정말 뜨거워요.",
+          "emo": "🍳"
+        },
+        {
+          "en": "smell",
+          "ko": "냄새가 나다",
+          "ex": "It smells so good!",
+          "exKo": "냄새가 정말 좋아요!",
+          "emo": "👃"
+        },
+        {
+          "en": "taste",
+          "ko": "맛보다",
+          "ex": "Can I taste it?",
+          "exKo": "맛 좀 봐도 돼요?",
+          "emo": "👅"
+        },
+        {
+          "en": "salt",
+          "ko": "소금",
+          "ex": "It needs more salt.",
+          "exKo": "소금이 좀 더 필요해요.",
+          "emo": "🧂"
+        },
+        {
+          "en": "leftovers",
+          "ko": "남은 음식",
+          "ex": "Let's eat the leftovers tomorrow.",
+          "exKo": "남은 건 내일 먹어요.",
+          "emo": "🥡"
+        }
+      ],
+      "dialog": [
+        {
+          "who": "A",
+          "en": "Let's make pasta tonight. I have an easy recipe.",
+          "ko": "오늘 저녁에 파스타 만들어요. 쉬운 레시피가 있어요."
+        },
+        {
+          "who": "B",
+          "en": "Great! Do we have all the ingredients?",
+          "ko": "좋아요! 재료는 다 있어요?"
+        },
+        {
+          "who": "A",
+          "en": "Yes. First, boil some water. Then chop the onion.",
+          "ko": "네. 먼저 물을 끓여요. 그다음에 양파를 잘게 썰어요."
+        },
+        {
+          "who": "B",
+          "en": "Okay, the onion is ready. What's next?",
+          "ko": "알겠어요, 양파 다 썰었어요. 다음은 뭐예요?"
+        },
+        {
+          "who": "A",
+          "en": "After that, put it in the pan and stir it.",
+          "ko": "그 후에 팬에 넣고 저어 주세요."
+        },
+        {
+          "who": "B",
+          "en": "Mmm, it smells good! Can I taste it?",
+          "ko": "음, 냄새 좋네요! 맛 좀 봐도 돼요?"
+        },
+        {
+          "who": "A",
+          "en": "Sure. How is it?",
+          "ko": "그럼요. 어때요?"
+        },
+        {
+          "who": "B",
+          "en": "It's good, but it needs a little more salt.",
+          "ko": "맛있는데, 소금이 조금 더 필요해요."
         }
       ]
     }
@@ -4044,7 +4167,7 @@
         ],
         [
           "She hasn't called me yet.",
-          "그녀가 아직 저한테 전화 안 했어요."
+          "그 친구가 아직 저한테 전화를 안 했어요."
         ]
       ],
       "qz": [
@@ -4183,6 +4306,59 @@
           ],
           "a": 1,
           "k": "왜 피곤해요? — 늦게까지 일해서요."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "level": "A2",
+      "t": "First · Then · After that (순서대로 말하기)",
+      "s": "요리 방법이나 할 일을 차례대로 설명하기",
+      "b": "<b>First,</b> = 먼저<br><b>Then</b> = 그다음에<br><b>After that,</b> = 그 후에<br><b>Finally,</b> = 마지막으로<br>First, boil the water. Then add the pasta. = 먼저 물을 끓이세요. 그다음에 파스타를 넣으세요.<br>순서를 설명할 때는 보통 <b>동사로 시작하는 문장</b>(명령문)과 같이 써요.",
+      "ex": [
+        [
+          "First, wash your hands.",
+          "먼저 손을 씻으세요."
+        ],
+        [
+          "Then chop the carrots.",
+          "그다음에 당근을 잘게 써세요."
+        ],
+        [
+          "Finally, add a little salt.",
+          "마지막으로 소금을 조금 넣으세요."
+        ]
+      ],
+      "qz": [
+        {
+          "q": "___, wash the rice. Then cook it.",
+          "o": [
+            "First",
+            "Finally",
+            "After"
+          ],
+          "a": 0,
+          "k": "먼저 쌀을 씻으세요. 그다음에 밥을 지으세요."
+        },
+        {
+          "q": "Boil the water. ___ add the noodles.",
+          "o": [
+            "Then",
+            "First",
+            "Before"
+          ],
+          "a": 0,
+          "k": "물을 끓이세요. 그다음에 면을 넣으세요."
+        },
+        {
+          "q": "First, chop the onion. After ___, put it in the pan.",
+          "o": [
+            "that",
+            "than",
+            "then"
+          ],
+          "a": 0,
+          "k": "먼저 양파를 잘게 써세요. 그 후에 팬에 넣으세요."
         }
       ]
     }
@@ -4787,6 +4963,31 @@
         ],
         "a": 0
       }
+    },
+    {
+      "date": "2026-12-18",
+      "en": "Help yourself.",
+      "ko": "마음껏 드세요. / 편하게 가져가세요.",
+      "note": "음식이나 간식을 차려 두고 '눈치 보지 말고 편하게 드세요' 할 때 써요. 집에 온 손님이나 회사 동료에게 자주 써요.",
+      "ex": [
+        [
+          "There's more pasta. Help yourself.",
+          "파스타 더 있어요. 마음껏 드세요."
+        ],
+        [
+          "I made cookies. Help yourself!",
+          "쿠키 만들었어요. 편하게 가져가세요!"
+        ]
+      ],
+      "quiz": {
+        "q": "친구가 집에 놀러 왔고, 식탁에 음식을 차려 두었어요. '마음껏 드세요'라고 하려면?",
+        "o": [
+          "Help yourself.",
+          "Help you.",
+          "Eat yourself."
+        ],
+        "a": 0
+      }
     }
   ],
   "news": [
@@ -4924,6 +5125,11 @@
       "date": "2026-12-17",
       "title": "새 단원 '집 보러 가기'",
       "body": "월세, 집주인, 공과금, 계약, 반려동물처럼 살 집을 보러 가서 묻고 답할 때 쓰는 말을 배워요. 문법은 'I like it because it's quiet.'처럼 이유와 결과를 이어 말하는 because · so예요."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "새 단원 '집에서 요리하기'",
+      "body": "레시피, 재료, 잘게 썰다, 끓이다, 젓다, 맛보다처럼 친구와 함께 요리할 때 쓰는 말을 배워요. 문법은 'First, boil the water. Then chop the onion.'처럼 순서대로 설명하는 방법이에요."
     }
   ]
 }
