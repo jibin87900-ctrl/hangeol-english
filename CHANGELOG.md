@@ -1,5 +1,12 @@
 # 변경 기록
 
+## 2026-12-19
+- 새 단원 '치과에서' (dentist, toothache, checkup, cavity, filling, sensitive, gums, numb, rinse, brush your teeth 10단어 + 치과에서 아픈 곳을 설명하고 충치 치료를 듣는 대화)
+- 문법 46과 'when ~ (~할 때)', 오늘의 표현 'Better safe than sorry.'
+- 기능 변경 없음 (S·낮은 위험 후보가 아직 앞선 M 작업에 묶여 있어 콘텐츠만 추가)
+- 다듬기: 최근 3일(도서관·집 보러 가기·집에서 요리하기) 다시 확인, 고칠 곳 없음
+- 리서치: Fluent Forever 그림 카드·소리 구분 훈련, VoiceTube 이중 자막·매일 말하기 (`research/2026-12-19.md`)
+
 ## 2026-12-18
 - 새 단원 '집에서 요리하기' (recipe, ingredients, chop, boil, stir, pan, smell, taste, salt, leftovers 10단어 + 친구와 파스타를 만들며 순서대로 요리하는 대화)
 - 문법 45과 'First · Then · After that (순서대로 말하기)', 오늘의 표현 'Help yourself.'

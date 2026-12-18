@@ -28,8 +28,8 @@
 | 문법 퀴즈를 틀린 과를 기억해 문법 탭 위에 '다시 풀어 볼까요?' 카드 (저장 키 추가) | Busuu Mistake Repair (research/2026-11-18.md) | M | 낮음 |
 | 지난 매일 단원 대화를 단원 목록에서 바로 다시 듣기 | Pimsleur '지난 대화 찾기 어렵다' 불만 (research/2026-11-04.md), Praktika '지난 레슨 다시 보기 어렵다' 불만 (research/2026-12-18.md) | M | 낮음 |
 | 말하기 판정 '너그럽게/보통' 설정 (저장 키 추가) | Rosetta Stone TruAccent 민감도 조절 (research/2026-11-05.md) | M | 낮음 |
-| 오늘의 표현 따라 말하기(마이크) 버튼 | Cake 표현 말하기 (research/2026-10-29.md) | M | 낮음 |
-| 회화 대화 줄의 단어를 눌러 뜻 보기·단어장에 담기 | Praktika 단어 저장 (research/2026-10-31.md), Beelinguapp 길게 눌러 뜻 보기 (research/2026-11-06.md), FluentU 누르면 뜻 나오는 자막 (research/2026-12-03.md), Praktika 레슨 중 단어 눌러 저장 (research/2026-12-18.md) | M | 낮음 |
+| 오늘의 표현 따라 말하기(마이크) 버튼 | Cake 표현 말하기 (research/2026-10-29.md), VoiceTube 매일 말하기 챌린지 (research/2026-12-19.md) | M | 낮음 |
+| 회화 대화 줄의 단어를 눌러 뜻 보기·단어장에 담기 | Praktika 단어 저장 (research/2026-10-31.md), Beelinguapp 길게 눌러 뜻 보기 (research/2026-11-06.md), FluentU 누르면 뜻 나오는 자막 (research/2026-12-03.md), Praktika 레슨 중 단어 눌러 저장 (research/2026-12-18.md), VoiceTube 자막 단어 눌러 뜻·저장 (research/2026-12-19.md) | M | 낮음 |
 | 매일 단원에 '나의 시점으로 다시 보기' 요약 1~2문장 (retell 선택 필드) | LingQ Mini Stories 다시 말하기 (research/2026-11-03.md) | M | 낮음 |
 | '5분 빠른 복습' 버튼 (시간 표시, 5분 뒤 자연스럽게 끝내기) | Drops 5분 세션 (research/2026-11-03.md), Memrise Speed Review (research/2026-12-13.md), LingoDeer 5-Min Quiz (research/2026-12-17.md) |
 | 단어장에 '말하기만 복습' 버튼 (약한 단어로 따라 말하기 문제만, 저장 키 추가 없음) | Memrise 목적별 복습 세션 (research/2026-12-13.md) | M | 낮음 |
@@ -47,7 +47,8 @@
 | 레슨 안에서 틀린 단어를 끝나기 전에 한 번 더 출제 | Quizlet Learn 재시험 (research/2026-11-02.md), 산타 맞힐 때까지 복습 (research/2026-11-12.md) | M | 중간 |
 | 대화 전체 듣기 뒤 내용 확인 퀴즈 1문제 | Babbel 듣기→퀴즈 (research/2026-10-30.md), LingQ 질문 레슨 (research/2026-11-03.md), Babbel Audio Recap 듣기→퀴즈 (research/2026-12-12.md) | M | 중간 |
 | 예문 빈칸 채우기 문제 (그 단원 단어의 짧은 예문에서 단어 빼기) | Lingvist 문장 속 카드 (research/2026-11-01.md), Clozemaster 빈칸 문장·초보자 부담 비판 (research/2026-11-05.md) | M | 중간 |
-| 듣고 맞는 이모지 고르기 문제 (번역 없이 소리→그림, 기존 emo 사용) | Rosetta Stone 그림 연결 (research/2026-11-05.md) | M | 중간 |
+| 듣고 맞는 이모지 고르기 문제 (번역 없이 소리→그림, 기존 emo 사용) | Rosetta Stone 그림 연결 (research/2026-11-05.md), Fluent Forever 그림 카드·셀프 테스트 (research/2026-12-19.md) | M | 중간 |
+| 비슷한 소리 구분 퀴즈 (light/right·file/pile·very/berry 한 쌍 듣고 고르기, 선택 필드 + 문제 유형 1개) | Fluent Forever minimal pair 테스트 (research/2026-12-19.md) | M | 중간 |
 | 새 레슨 중간에 '복습할 때가 된 단어' 1~2개 섞기 | Clozemaster Play 모드 (research/2026-11-05.md) | M | 중간 |
 | 복습 문제 유형 섞기 (듣기·쓰기·예문 빈칸, 영어→뜻/뜻→영어 번갈아) | Busuu 리뷰의 '복습이 반복적' 불만 (research/2026-10-27.md), Pimsleur 객관식 게임 비판·양방향 카드 (research/2026-11-04.md) | M | 중간 |
 | 일주일에 한 번 '쉬는 날'(하루 빠져도 연속 기록 유지, 저장 키 추가) | Duolingo Streak Freeze (research/2026-10-31.md) | M | 중간 |
@@ -63,6 +64,7 @@
 | 주간 리그·랭킹 (혼자 쓰는 앱이라 과거 나와 경쟁 형태) | 동기 부여 | L | 중간 |
 
 ## 완료
+- 2026-12-19 (원칙) 매일 단원 이모지는 단어를 바로 떠올리게 하는 것만 고른다 (Fluent Forever '엉뚱한 그림' 불만, research/2026-12-19.md)
 - 2026-12-18 (원칙) 안내·설명은 처음부터 한국어, 영어는 짧은 대본 안에서만 — 매일 대화 8줄 이하·한 줄 9단어 안팎 (Praktika 모국어 모드·'너무 빠르다' 불만, research/2026-12-18.md)
 - 2026-12-17 (원칙) 자유 대화 AI 대신 짧고 자연스러운 대본 연습 유지 — 서버·API 없이 (Mondly 챗봇 '대본 밖 말에 약함' 비판, research/2026-12-17.md)
 - 2026-12-17 (원칙) 매일 문법의 문장 틀을 그날 회화에 한 번 이상 넣는다 (LingoDeer '말할 기회 부족' 평, research/2026-12-17.md)
@@ -114,3 +116,4 @@
 | 2026-12-14 | Speak 겨울 업데이트(Speak Level·스트릭 기념일·짧은 어휘 세션)·AI Tutor Calls·'레벨 오를수록 반복적' 리뷰, Cake 역할 바꾸기·My Sentences·'스스로 말할 시간 부족' 비판 — 꾸준함 보상·대화 다시 쓰기 관점 (본문 접속 차단으로 검색 결과만 사용) |
 | 2026-12-17 | LingoDeer REVIEW 탭(Flashcards·Knowledge Cards·5-Min Quiz)·Test Out·'말할 기회 부족' 평, Mondly Daily→Weekly→Monthly 구조·챗봇 '대본 밖 말에 약함' 비판 — 배운 것 모아 다시 꺼내기·건너뛰기·대본 연습 관점 (본문 접속 차단으로 검색 결과만 사용) |
 | 2026-12-18 | Praktika 모국어로 공부하기·단어 눌러 저장·초보자 '너무 빠르다'·'지난 레슨 못 찾음' 불만, 말해보카 20문제 진단·망각 곡선 자동 복습·홈 화면 위젯 — 초보자 막힘·다시 꺼내 보기 관점 (본문 접속 차단으로 검색 결과만 사용) |
+| 2026-12-19 | Fluent Forever 그림 카드·minimal pair 소리 구분·음성 인식 없음·문법 설명 부족 비판, VoiceTube 이중 자막·단어 눌러 저장·매일 말하기 챌린지·서버 연결 불만 — 번역 없이 그림·소리로 익히기·영상 자막 학습 관점 (본문 접속 차단으로 검색 결과만 사용) |

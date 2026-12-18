@@ -3034,6 +3034,129 @@
           "ko": "맛있는데, 소금이 조금 더 필요해요."
         }
       ]
+    },
+    {
+      "id": "d20261219",
+      "date": "2026-12-19",
+      "name": "치과에서",
+      "roles": {
+        "A": "치과 의사",
+        "B": "나"
+      },
+      "words": [
+        {
+          "en": "dentist",
+          "ko": "치과 의사",
+          "ex": "I see the dentist twice a year.",
+          "exKo": "저는 1년에 두 번 치과에 가요.",
+          "emo": "🧑‍⚕️"
+        },
+        {
+          "en": "toothache",
+          "ko": "치통, 이앓이",
+          "ex": "I have a bad toothache.",
+          "exKo": "이가 많이 아파요.",
+          "emo": "😣"
+        },
+        {
+          "en": "checkup",
+          "ko": "정기 검진",
+          "ex": "It's time for my checkup.",
+          "exKo": "정기 검진 받을 때가 됐어요.",
+          "emo": "📋"
+        },
+        {
+          "en": "cavity",
+          "ko": "충치",
+          "ex": "You have one small cavity.",
+          "exKo": "작은 충치가 하나 있어요.",
+          "emo": "🦷"
+        },
+        {
+          "en": "filling",
+          "ko": "(이를) 때운 것, 때우기",
+          "ex": "I need a filling.",
+          "exKo": "이를 때워야 해요.",
+          "emo": "🛠️"
+        },
+        {
+          "en": "sensitive",
+          "ko": "(이가) 시린, 예민한",
+          "ex": "My teeth are sensitive to cold.",
+          "exKo": "찬 걸 먹으면 이가 시려요.",
+          "emo": "🥶"
+        },
+        {
+          "en": "gums",
+          "ko": "잇몸",
+          "ex": "Your gums are a little red.",
+          "exKo": "잇몸이 조금 빨개요.",
+          "emo": "👄"
+        },
+        {
+          "en": "numb",
+          "ko": "감각이 없는, 얼얼한",
+          "ex": "My mouth still feels numb.",
+          "exKo": "입이 아직 얼얼해요.",
+          "emo": "😶"
+        },
+        {
+          "en": "rinse",
+          "ko": "(입을) 헹구다",
+          "ex": "Rinse your mouth with water.",
+          "exKo": "물로 입을 헹구세요.",
+          "emo": "🚰"
+        },
+        {
+          "en": "brush your teeth",
+          "ko": "이를 닦다",
+          "ex": "Brush your teeth before bed.",
+          "exKo": "자기 전에 이를 닦으세요.",
+          "emo": "🪥"
+        }
+      ],
+      "dialog": [
+        {
+          "who": "A",
+          "en": "Hi. What brings you in today?",
+          "ko": "안녕하세요. 오늘은 어디가 불편해서 오셨어요?"
+        },
+        {
+          "who": "B",
+          "en": "I have a toothache. It hurts when I eat.",
+          "ko": "이가 아파요. 뭘 먹을 때 아파요."
+        },
+        {
+          "who": "A",
+          "en": "Let me take a look. Open wide, please.",
+          "ko": "한번 볼게요. 입을 크게 벌려 주세요."
+        },
+        {
+          "who": "B",
+          "en": "Also, my teeth are sensitive when I drink cold water.",
+          "ko": "그리고 찬물을 마실 때 이가 시려요."
+        },
+        {
+          "who": "A",
+          "en": "You have a small cavity. You need a filling.",
+          "ko": "작은 충치가 있어요. 때워야 해요."
+        },
+        {
+          "who": "B",
+          "en": "Oh no. Will it hurt?",
+          "ko": "이런. 아플까요?"
+        },
+        {
+          "who": "A",
+          "en": "Don't worry. Your mouth will be numb.",
+          "ko": "걱정 마세요. 입이 마취돼서 감각이 없을 거예요."
+        },
+        {
+          "who": "B",
+          "en": "Okay. Thank you, doctor.",
+          "ko": "알겠어요. 고맙습니다, 선생님."
+        }
+      ]
     }
   ],
   "grammar": [
@@ -4361,6 +4484,59 @@
           "k": "먼저 양파를 잘게 써세요. 그 후에 팬에 넣으세요."
         }
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "level": "A2",
+      "t": "when ~ (~할 때)",
+      "s": "언제 그런지 이어서 말하기 (아픈 곳 설명하기)",
+      "b": "<b>when</b> + 주어 + 동사 = ~할 때<br>It hurts <b>when I eat</b>. = 먹을 때 아파요.<br><b>When I eat</b>, it hurts. 처럼 앞에 와도 돼요. 앞에 오면 쉼표(,)를 찍어요.<br>평소에 그런 일이라면 when 뒤에 <b>현재형</b>을 써요.<br>지난 일이라면 <b>과거형</b>: When I was a kid, ~ = 어렸을 때 ~",
+      "ex": [
+        [
+          "It hurts when I drink cold water.",
+          "찬물을 마실 때 아파요."
+        ],
+        [
+          "When I'm tired, I go to bed early.",
+          "피곤할 때는 일찍 자요."
+        ],
+        [
+          "When I was a kid, I hated the dentist.",
+          "어렸을 때는 치과가 정말 싫었어요."
+        ]
+      ],
+      "qz": [
+        {
+          "q": "It hurts ___ I chew.",
+          "o": [
+            "when",
+            "what",
+            "who"
+          ],
+          "a": 0,
+          "k": "씹을 때 아파요."
+        },
+        {
+          "q": "When I ___ tired, I drink coffee.",
+          "o": [
+            "am",
+            "is",
+            "are"
+          ],
+          "a": 0,
+          "k": "피곤할 때 커피를 마셔요."
+        },
+        {
+          "q": "When I was a kid, I ___ candy every day.",
+          "o": [
+            "eat",
+            "ate",
+            "eating"
+          ],
+          "a": 1,
+          "k": "어렸을 때 매일 사탕을 먹었어요."
+        }
+      ]
     }
   ],
   "expressions": [
@@ -4988,6 +5164,31 @@
         ],
         "a": 0
       }
+    },
+    {
+      "date": "2026-12-19",
+      "en": "Better safe than sorry.",
+      "ko": "조심해서 나쁠 건 없죠. / 혹시 모르니까요.",
+      "note": "나중에 후회하는 것보다 미리 조심하는 게 낫다는 뜻이에요. 우산을 챙기거나 병원에 가 보거나, 미리 대비할 때 가볍게 덧붙여요.",
+      "ex": [
+        [
+          "I'll bring an umbrella. Better safe than sorry.",
+          "우산 챙길게요. 혹시 모르니까요."
+        ],
+        [
+          "Let's see the dentist. Better safe than sorry.",
+          "치과에 가 봐요. 조심해서 나쁠 건 없잖아요."
+        ]
+      ],
+      "quiz": {
+        "q": "비 소식은 없지만 혹시 몰라 우산을 챙기면서 '혹시 모르니까요'라고 하려면?",
+        "o": [
+          "Better safe than sorry.",
+          "Better sorry than safe.",
+          "Safe is better sorry."
+        ],
+        "a": 0
+      }
     }
   ],
   "news": [
@@ -5130,6 +5331,11 @@
       "date": "2026-12-18",
       "title": "새 단원 '집에서 요리하기'",
       "body": "레시피, 재료, 잘게 썰다, 끓이다, 젓다, 맛보다처럼 친구와 함께 요리할 때 쓰는 말을 배워요. 문법은 'First, boil the water. Then chop the onion.'처럼 순서대로 설명하는 방법이에요."
+    },
+    {
+      "date": "2026-12-19",
+      "title": "새 단원 '치과에서'",
+      "body": "치통, 충치, 때우기, 잇몸, 이가 시리다처럼 치과에서 아픈 곳을 설명할 때 쓰는 말을 배워요. 문법은 'It hurts when I eat.'처럼 '~할 때'를 이어 말하는 방법이에요."
     }
   ]
 }
