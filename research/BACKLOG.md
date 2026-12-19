@@ -5,7 +5,9 @@
 ## 후보 (우선순위 순)
 | 아이디어 | 근거·출처 | 크기 | 위험 |
 |---|---|---|---|
-| 회화 듣기에서 내 역할(B) 문장 가리기 → 떠올린 뒤 탭해서 확인 | Speak 말하기 드릴 (research/2026-10-28.md), Pimsleur 기대 원리 (research/2026-11-04.md), Rosetta Stone Milestone (research/2026-11-05.md), Duolingo Falstaff 통화 (research/2026-11-12.md), Glossika '따라 한 문장≠만든 문장' 비판 (research/2026-12-03.md), Speakly LIVE 상황 '대화 다시 만들기' (research/2026-12-04.md), Langua '막히면 모국어로' 도움 → 한국어 보고 떠올리기 (research/2026-12-11.md), Babbel Everyday Conversations 한 역할 맡아 말하기 (research/2026-12-12.md) | M | 낮음 |
+| 회화 듣기에서 내 역할(B) 문장 가리기 → 떠올린 뒤 탭해서 확인 | Speak 말하기 드릴 (research/2026-10-28.md), Pimsleur 기대 원리 (research/2026-11-04.md), Rosetta Stone Milestone (research/2026-11-05.md), Duolingo Falstaff 통화 (research/2026-11-12.md), Glossika '따라 한 문장≠만든 문장' 비판 (research/2026-12-03.md), Speakly LIVE 상황 '대화 다시 만들기' (research/2026-12-04.md), Langua '막히면 모국어로' 도움 → 한국어 보고 떠올리기 (research/2026-12-11.md), Babbel Everyday Conversations 한 역할 맡아 말하기 (research/2026-12-12.md), Cambly 튜터 '번역해 준 뒤 다시 영어로 말하게' (research/2026-12-20.md) | M | 낮음 |
+| 학습 탭 '오늘의 한마디 질문' 카드 (What did you do today? 등 쉬운 질문 + 해석 + 눌러서 예시 답 2개, 저장 키 추가 없음) | Cambly 초보자 시작 질문 (research/2026-12-20.md) | M | 낮음 |
+| 말하기에서 틀린 문장을 레슨 결과 화면에 '다시 볼 문장'으로 모아 보기 (저장 키 추가 없음) | Cambly 채팅창 교정 '나중에 다시 보기' (research/2026-12-20.md) | M | 낮음 |
 | 회화 '역할 바꾸기' (A 역할로도 연습: A 줄 가리기·A 줄 말하기, 위 'B 문장 가리기'와 같이 만들기) | Cake 역할 바꾸기 (research/2026-12-14.md) | M | 낮음 |
 | 회화 줄을 '내 문장'에 담기 (+ 버튼, 단어장에 '내 문장' 목록, 저장 키 추가) | Cake My Sentences, Speak 줄·단어 저장 (research/2026-12-14.md) | M | 낮음 |
 | 회화 화면 '소리만 듣기' 토글 (영어·해석 모두 가리고 눌러서 확인, 저장 키 추가 없음) | Duolingo 초보자 통화 자막 켜기/끄기 (research/2026-12-11.md) | M | 낮음 |
@@ -64,6 +66,7 @@
 | 주간 리그·랭킹 (혼자 쓰는 앱이라 과거 나와 경쟁 형태) | 동기 부여 | L | 중간 |
 
 ## 완료
+- 2026-12-20 (원칙) 하트·에너지·시간 제한처럼 학습량을 막는 장치는 넣지 않는다 — 틀려도 끝까지 풀 수 있게 (Duolingo Energy 반발, research/2026-12-20.md)
 - 2026-12-19 (원칙) 매일 단원 이모지는 단어를 바로 떠올리게 하는 것만 고른다 (Fluent Forever '엉뚱한 그림' 불만, research/2026-12-19.md)
 - 2026-12-18 (원칙) 안내·설명은 처음부터 한국어, 영어는 짧은 대본 안에서만 — 매일 대화 8줄 이하·한 줄 9단어 안팎 (Praktika 모국어 모드·'너무 빠르다' 불만, research/2026-12-18.md)
 - 2026-12-17 (원칙) 자유 대화 AI 대신 짧고 자연스러운 대본 연습 유지 — 서버·API 없이 (Mondly 챗봇 '대본 밖 말에 약함' 비판, research/2026-12-17.md)
@@ -117,3 +120,4 @@
 | 2026-12-17 | LingoDeer REVIEW 탭(Flashcards·Knowledge Cards·5-Min Quiz)·Test Out·'말할 기회 부족' 평, Mondly Daily→Weekly→Monthly 구조·챗봇 '대본 밖 말에 약함' 비판 — 배운 것 모아 다시 꺼내기·건너뛰기·대본 연습 관점 (본문 접속 차단으로 검색 결과만 사용) |
 | 2026-12-18 | Praktika 모국어로 공부하기·단어 눌러 저장·초보자 '너무 빠르다'·'지난 레슨 못 찾음' 불만, 말해보카 20문제 진단·망각 곡선 자동 복습·홈 화면 위젯 — 초보자 막힘·다시 꺼내 보기 관점 (본문 접속 차단으로 검색 결과만 사용) |
 | 2026-12-19 | Fluent Forever 그림 카드·minimal pair 소리 구분·음성 인식 없음·문법 설명 부족 비판, VoiceTube 이중 자막·단어 눌러 저장·매일 말하기 챌린지·서버 연결 불만 — 번역 없이 그림·소리로 익히기·영상 자막 학습 관점 (본문 접속 차단으로 검색 결과만 사용) |
+| 2026-12-20 | Duolingo 하트→에너지 제도·'완벽한 레슨에도 줄어든다' 반발·청원, Cambly 초보자 권장·튜터 지침(번역 뒤 다시 영어로·채팅창 교정·쉬운 시작 질문) — 학습량 제한 보상 구조·사람 튜터의 초보자 돕기 관점 (본문 접속 차단으로 검색 결과만 사용) |

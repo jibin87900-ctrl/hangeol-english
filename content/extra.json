@@ -3157,6 +3157,129 @@
           "ko": "알겠어요. 고맙습니다, 선생님."
         }
       ]
+    },
+    {
+      "id": "d20261220",
+      "date": "2026-12-20",
+      "name": "버스 타기",
+      "roles": {
+        "A": "버스 기사",
+        "B": "나"
+      },
+      "words": [
+        {
+          "en": "bus stop",
+          "ko": "버스 정류장",
+          "ex": "The bus stop is across the street.",
+          "exKo": "버스 정류장은 길 건너편에 있어요.",
+          "emo": "🚏"
+        },
+        {
+          "en": "downtown",
+          "ko": "시내, 시내로",
+          "ex": "Does this bus go downtown?",
+          "exKo": "이 버스 시내로 가요?",
+          "emo": "🏙️"
+        },
+        {
+          "en": "transfer",
+          "ko": "갈아타다, 환승하다",
+          "ex": "You need to transfer at City Hall.",
+          "exKo": "시청에서 갈아타야 해요.",
+          "emo": "🔄"
+        },
+        {
+          "en": "bus pass",
+          "ko": "버스 정기권",
+          "ex": "I have a monthly bus pass.",
+          "exKo": "저는 한 달짜리 버스 정기권이 있어요.",
+          "emo": "🎫"
+        },
+        {
+          "en": "tap",
+          "ko": "(카드를) 찍다, 대다",
+          "ex": "Tap your card here, please.",
+          "exKo": "여기에 카드를 찍어 주세요.",
+          "emo": "💳"
+        },
+        {
+          "en": "next stop",
+          "ko": "다음 정류장",
+          "ex": "Is the next stop Main Street?",
+          "exKo": "다음 정류장이 메인 스트리트예요?",
+          "emo": "🔔"
+        },
+        {
+          "en": "crowded",
+          "ko": "붐비는, 사람이 많은",
+          "ex": "The bus is really crowded.",
+          "exKo": "버스가 정말 붐벼요.",
+          "emo": "👥"
+        },
+        {
+          "en": "get on",
+          "ko": "(버스·지하철에) 타다",
+          "ex": "Get on the number 5 bus.",
+          "exKo": "5번 버스를 타세요.",
+          "emo": "🚌"
+        },
+        {
+          "en": "get off",
+          "ko": "(버스·지하철에서) 내리다",
+          "ex": "I'll get off at the next stop.",
+          "exKo": "다음 정류장에서 내릴게요.",
+          "emo": "🚶"
+        },
+        {
+          "en": "miss the bus",
+          "ko": "버스를 놓치다",
+          "ex": "Hurry, or we'll miss the bus!",
+          "exKo": "서둘러요, 안 그러면 버스 놓쳐요!",
+          "emo": "🏃"
+        }
+      ],
+      "dialog": [
+        {
+          "who": "B",
+          "en": "Excuse me. Does this bus go downtown?",
+          "ko": "실례합니다. 이 버스 시내로 가요?"
+        },
+        {
+          "who": "A",
+          "en": "Yes, it does. Just tap your card here.",
+          "ko": "네, 가요. 여기에 카드만 찍으세요."
+        },
+        {
+          "who": "B",
+          "en": "Okay. Do I need to transfer?",
+          "ko": "알겠어요. 갈아타야 해요?"
+        },
+        {
+          "who": "A",
+          "en": "No. Get off at City Hall. It's the sixth stop.",
+          "ko": "아니요. 시청에서 내리세요. 여섯 번째 정류장이에요."
+        },
+        {
+          "who": "B",
+          "en": "Thanks. How often does this bus come?",
+          "ko": "고마워요. 이 버스는 얼마나 자주 와요?"
+        },
+        {
+          "who": "A",
+          "en": "Every ten minutes. But it gets crowded at rush hour.",
+          "ko": "10분마다 와요. 그런데 출퇴근 시간에는 붐벼요."
+        },
+        {
+          "who": "B",
+          "en": "Got it. Could you tell me when we get there?",
+          "ko": "알겠어요. 도착하면 알려 주실 수 있어요?"
+        },
+        {
+          "who": "A",
+          "en": "Sure. Go ahead and have a seat.",
+          "ko": "그럼요. 자리에 앉으세요."
+        }
+      ]
     }
   ],
   "grammar": [
@@ -4537,6 +4660,59 @@
           "k": "어렸을 때 매일 사탕을 먹었어요."
         }
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "level": "A2",
+      "t": "How often ~? · every ~ (얼마나 자주, ~마다)",
+      "s": "얼마나 자주 하는지 묻고 답하기 (버스 시간 묻기)",
+      "b": "<b>How often</b> ~? = 얼마나 자주 ~해요?<br><b>every</b> + 시간 = ~마다: every 10 minutes (10분마다), every day (매일)<br><b>once</b> a week = 일주일에 한 번, <b>twice</b> a week = 일주일에 두 번<br>세 번부터는 <b>three times</b> a week 처럼 times를 써요.",
+      "ex": [
+        [
+          "How often does the bus come?",
+          "버스가 얼마나 자주 와요?"
+        ],
+        [
+          "It comes every 10 minutes.",
+          "10분마다 와요."
+        ],
+        [
+          "I take the bus twice a day.",
+          "저는 하루에 두 번 버스를 타요."
+        ]
+      ],
+      "qz": [
+        {
+          "q": "The bus comes ___ 15 minutes.",
+          "o": [
+            "every",
+            "often",
+            "once"
+          ],
+          "a": 0,
+          "k": "버스는 15분마다 와요."
+        },
+        {
+          "q": "___ often do you go to the gym?",
+          "o": [
+            "How",
+            "What",
+            "Where"
+          ],
+          "a": 0,
+          "k": "헬스장에 얼마나 자주 가요?"
+        },
+        {
+          "q": "I call my mom three ___ a week.",
+          "o": [
+            "times",
+            "time",
+            "once"
+          ],
+          "a": 0,
+          "k": "저는 엄마한테 일주일에 세 번 전화해요."
+        }
+      ]
     }
   ],
   "expressions": [
@@ -5189,6 +5365,31 @@
         ],
         "a": 0
       }
+    },
+    {
+      "date": "2026-12-20",
+      "en": "Excuse me, coming through.",
+      "ko": "잠깐만요, 좀 지나갈게요.",
+      "note": "붐비는 버스나 지하철에서 내릴 때, 사람들 사이를 지나가야 할 때 써요. 짧게 'Excuse me.'라고만 해도 돼요.",
+      "ex": [
+        [
+          "Excuse me, coming through. This is my stop.",
+          "잠깐만요, 좀 지나갈게요. 여기서 내려요."
+        ],
+        [
+          "Sorry, excuse me. Coming through!",
+          "죄송해요, 실례할게요. 좀 지나갈게요!"
+        ]
+      ],
+      "quiz": {
+        "q": "붐비는 버스에서 내리려고 사람들 사이로 지나갈 때 하는 말은?",
+        "o": [
+          "Excuse me, coming through.",
+          "Excuse me, welcome back.",
+          "Excuse me, nice to meet you."
+        ],
+        "a": 0
+      }
     }
   ],
   "news": [
@@ -5336,6 +5537,11 @@
       "date": "2026-12-19",
       "title": "새 단원 '치과에서'",
       "body": "치통, 충치, 때우기, 잇몸, 이가 시리다처럼 치과에서 아픈 곳을 설명할 때 쓰는 말을 배워요. 문법은 'It hurts when I eat.'처럼 '~할 때'를 이어 말하는 방법이에요."
+    },
+    {
+      "date": "2026-12-20",
+      "title": "새 단원 '버스 타기'",
+      "body": "버스 정류장, 갈아타다, 카드를 찍다, 붐비는, 내리다처럼 버스를 탈 때 쓰는 말을 배워요. 문법은 'How often does the bus come? — Every 10 minutes.'처럼 얼마나 자주인지 묻고 답하는 방법이에요."
     }
   ]
 }

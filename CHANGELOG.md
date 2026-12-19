@@ -1,5 +1,12 @@
 # 변경 기록
 
+## 2026-12-20
+- 새 단원 '버스 타기' (bus stop, downtown, transfer, bus pass, tap, next stop, crowded, get on, get off, miss the bus 10단어 + 버스 기사에게 시내로 가는지·환승·배차 간격을 묻는 대화)
+- 문법 47과 'How often ~? · every ~ (얼마나 자주, ~마다)', 오늘의 표현 'Excuse me, coming through.'
+- 기능 변경 없음 (S·낮은 위험 후보가 아직 앞선 M 작업에 묶여 있어 콘텐츠만 추가)
+- 다듬기: 최근 3일(집 보러 가기·집에서 요리하기·치과에서) 다시 확인, 고칠 곳 없음
+- 리서치: Duolingo 에너지 제도와 반발, Cambly 초보자 지도법 (`research/2026-12-20.md`)
+
 ## 2026-12-19
 - 새 단원 '치과에서' (dentist, toothache, checkup, cavity, filling, sensitive, gums, numb, rinse, brush your teeth 10단어 + 치과에서 아픈 곳을 설명하고 충치 치료를 듣는 대화)
 - 문법 46과 'when ~ (~할 때)', 오늘의 표현 'Better safe than sorry.'
