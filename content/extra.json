@@ -3124,7 +3124,7 @@
         {
           "who": "B",
           "en": "I have a toothache. It hurts when I eat.",
-          "ko": "이가 아파요. 뭘 먹을 때 아파요."
+          "ko": "이가 아파요. 먹을 때 아파요."
         },
         {
           "who": "A",
@@ -3278,6 +3278,129 @@
           "who": "A",
           "en": "Sure. Go ahead and have a seat.",
           "ko": "그럼요. 자리에 앉으세요."
+        }
+      ]
+    },
+    {
+      "id": "d20261221",
+      "date": "2026-12-21",
+      "name": "선물 고르기",
+      "roles": {
+        "A": "가게 점원",
+        "B": "나"
+      },
+      "words": [
+        {
+          "en": "present",
+          "ko": "선물",
+          "ex": "I got you a present.",
+          "exKo": "선물 하나 샀어요.",
+          "emo": "🎁"
+        },
+        {
+          "en": "wrap",
+          "ko": "포장하다, 싸다",
+          "ex": "Can you wrap it, please?",
+          "exKo": "포장해 주실 수 있어요?",
+          "emo": "🎀"
+        },
+        {
+          "en": "gift card",
+          "ko": "기프트 카드, 상품권",
+          "ex": "I'll just get her a gift card.",
+          "exKo": "그냥 그분한테 기프트 카드를 사 줄래요.",
+          "emo": "💳"
+        },
+        {
+          "en": "gift receipt",
+          "ko": "교환용 영수증",
+          "ex": "Here's a gift receipt, just in case.",
+          "exKo": "혹시 모르니 교환용 영수증 드릴게요.",
+          "emo": "🧾"
+        },
+        {
+          "en": "budget",
+          "ko": "예산",
+          "ex": "My budget is twenty dollars.",
+          "exKo": "제 예산은 20달러예요.",
+          "emo": "💰"
+        },
+        {
+          "en": "mug",
+          "ko": "머그잔",
+          "ex": "This mug is so cute.",
+          "exKo": "이 머그잔 정말 귀여워요.",
+          "emo": "☕"
+        },
+        {
+          "en": "candle",
+          "ko": "양초, 향초",
+          "ex": "This candle smells nice.",
+          "exKo": "이 향초 향이 좋아요.",
+          "emo": "🕯️"
+        },
+        {
+          "en": "pick out",
+          "ko": "고르다",
+          "ex": "Can you help me pick out a gift?",
+          "exKo": "선물 고르는 것 좀 도와줄래요?",
+          "emo": "🛍️"
+        },
+        {
+          "en": "half off",
+          "ko": "반값, 50% 할인",
+          "ex": "Everything is half off today.",
+          "exKo": "오늘은 전부 반값이에요.",
+          "emo": "🏷️"
+        },
+        {
+          "en": "thoughtful",
+          "ko": "마음이 담긴, 세심한",
+          "ex": "What a thoughtful gift!",
+          "exKo": "정말 마음이 담긴 선물이네요!",
+          "emo": "💝"
+        }
+      ],
+      "dialog": [
+        {
+          "who": "A",
+          "en": "Hi! Can I help you find something?",
+          "ko": "안녕하세요! 찾으시는 거 있으세요?"
+        },
+        {
+          "who": "B",
+          "en": "Yes, I'm picking out a present for my mom.",
+          "ko": "네, 엄마 선물을 고르고 있어요."
+        },
+        {
+          "who": "A",
+          "en": "Sure. What's your budget?",
+          "ko": "좋아요. 예산은 얼마예요?"
+        },
+        {
+          "who": "B",
+          "en": "About twenty dollars.",
+          "ko": "20달러 정도요."
+        },
+        {
+          "who": "A",
+          "en": "How about this mug? It's bigger than that one.",
+          "ko": "이 머그잔은 어때요? 저것보다 더 커요."
+        },
+        {
+          "who": "B",
+          "en": "Nice! But that candle is cheaper than the mug.",
+          "ko": "좋네요! 그런데 저 향초가 머그잔보다 더 싸요."
+        },
+        {
+          "who": "A",
+          "en": "The mug is half off today. It's only eight dollars.",
+          "ko": "머그잔은 오늘 반값이에요. 8달러밖에 안 해요."
+        },
+        {
+          "who": "B",
+          "en": "Perfect. I'll take it. Can you wrap it, please?",
+          "ko": "딱 좋네요. 이걸로 할게요. 포장해 주실 수 있어요?"
         }
       ]
     }
@@ -4713,6 +4836,59 @@
           "k": "저는 엄마한테 일주일에 세 번 전화해요."
         }
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "level": "A2",
+      "t": "비교급 -er than (~보다 더 ~해요)",
+      "s": "두 가지를 견주어 말하기 (선물 고르기)",
+      "b": "<b>형용사 + -er + than</b> = ~보다 더 ~해요<br>cheap → <b>cheaper</b>, soft → <b>softer</b><br>This scarf is <b>cheaper than</b> that one. = 이 목도리가 저것보다 더 싸요.<br>-y로 끝나면 y를 i로 바꿔요: easy → <b>easier</b><br>긴 단어는 앞에 <b>more</b>를 붙여요: expensive → <b>more expensive</b><br>good → <b>better</b>처럼 모양이 바뀌는 것도 있어요.",
+      "ex": [
+        [
+          "This candle is cheaper than the scarf.",
+          "이 향초가 목도리보다 더 싸요."
+        ],
+        [
+          "Today is colder than yesterday.",
+          "오늘이 어제보다 더 추워요."
+        ],
+        [
+          "This bag is more expensive than that one.",
+          "이 가방이 저것보다 더 비싸요."
+        ]
+      ],
+      "qz": [
+        {
+          "q": "The red scarf is ___ than the blue one.",
+          "o": [
+            "cheaper",
+            "cheap",
+            "cheapest"
+          ],
+          "a": 0,
+          "k": "빨간 목도리가 파란 것보다 더 싸요."
+        },
+        {
+          "q": "This phone is ___ expensive than that one.",
+          "o": [
+            "more",
+            "very",
+            "most"
+          ],
+          "a": 0,
+          "k": "이 휴대폰이 저것보다 더 비싸요."
+        },
+        {
+          "q": "Your idea is ___ than mine.",
+          "o": [
+            "better",
+            "gooder",
+            "more good"
+          ],
+          "a": 0,
+          "k": "당신 생각이 제 생각보다 더 좋아요."
+        }
+      ]
     }
   ],
   "expressions": [
@@ -5390,6 +5566,31 @@
         ],
         "a": 0
       }
+    },
+    {
+      "date": "2026-12-21",
+      "en": "It's the thought that counts.",
+      "ko": "마음이 중요하죠.",
+      "note": "선물이 작거나 생각과 달라도 '주는 사람의 마음이 중요하다'고 할 때 써요. 작은 선물을 주면서 겸손하게 말할 때도 써요.",
+      "ex": [
+        [
+          "It's a small gift, but it's the thought that counts.",
+          "작은 선물이지만, 마음이 중요하잖아요."
+        ],
+        [
+          "Don't worry about the price. It's the thought that counts.",
+          "가격은 신경 쓰지 마세요. 마음이 중요하죠."
+        ]
+      ],
+      "quiz": {
+        "q": "친구가 '선물이 너무 작아서 미안해요'라고 할 때 '마음이 중요하죠'라고 하려면?",
+        "o": [
+          "It's the thought that counts.",
+          "It's the price that counts.",
+          "It's the gift that thinks."
+        ],
+        "a": 0
+      }
     }
   ],
   "news": [
@@ -5542,6 +5743,11 @@
       "date": "2026-12-20",
       "title": "새 단원 '버스 타기'",
       "body": "버스 정류장, 갈아타다, 카드를 찍다, 붐비는, 내리다처럼 버스를 탈 때 쓰는 말을 배워요. 문법은 'How often does the bus come? — Every 10 minutes.'처럼 얼마나 자주인지 묻고 답하는 방법이에요."
+    },
+    {
+      "date": "2026-12-21",
+      "title": "새 단원 '선물 고르기'",
+      "body": "선물, 예산, 포장하다, 반값, 교환용 영수증처럼 연말 선물을 살 때 쓰는 말을 배워요. 문법은 'This candle is cheaper than the mug.'처럼 두 가지를 견주어 '~보다 더 ~해요'라고 말하는 방법이에요."
     }
   ]
 }

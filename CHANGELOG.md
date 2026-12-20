@@ -1,5 +1,12 @@
 # 변경 기록
 
+## 2026-12-21
+- 새 단원 '선물 고르기' (present, wrap, gift card, gift receipt, budget, mug, candle, pick out, half off, thoughtful 10단어 + 가게 점원과 엄마 선물을 고르고 포장을 부탁하는 대화)
+- 문법 48과 '비교급 -er than (~보다 더 ~해요)', 오늘의 표현 'It's the thought that counts.'
+- 기능 변경 없음 (S·낮은 위험 후보가 아직 앞선 M 작업에 묶여 있어 콘텐츠만 추가)
+- 다듬기: 최근 3일(집에서 요리하기·치과에서·버스 타기) 다시 확인 — 치과 대화 해석 '뭘 먹을 때 아파요'를 '먹을 때 아파요'로
+- 리서치: Speechling 듣기·녹음·비교 드릴, BBC 6 Minute English 구성 (`research/2026-12-21.md`)
+
 ## 2026-12-20
 - 새 단원 '버스 타기' (bus stop, downtown, transfer, bus pass, tap, next stop, crowded, get on, get off, miss the bus 10단어 + 버스 기사에게 시내로 가는지·환승·배차 간격을 묻는 대화)
 - 문법 47과 'How often ~? · every ~ (얼마나 자주, ~마다)', 오늘의 표현 'Excuse me, coming through.'
