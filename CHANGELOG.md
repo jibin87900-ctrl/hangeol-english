@@ -1,5 +1,12 @@
 # 변경 기록
 
+## 2026-12-24
+- 새 단원 '빵집에서 케이크 사기' (bakery, strawberry, slice, whole, all out, best seller, cookie, order ahead, last one, Christmas Eve 10단어 + 크리스마스이브에 빵집에서 케이크를 고르는 대화)
+- 문법 49과 '최상급 the -est (가장 ~해요)', 오늘의 표현 'Happy holidays!'
+- 기능 변경 없음 (S·낮은 위험 후보가 아직 앞선 M 작업에 묶여 있어 콘텐츠만 추가)
+- 다듬기: 최근 3일(치과에서·버스 타기·선물 고르기) 다시 확인, 고칠 곳 없음
+- 리서치: Preply 수업 요약·매일 연습·상황 연습, italki Smart Lessons (`research/2026-12-24.md`)
+
 ## 2026-12-21
 - 새 단원 '선물 고르기' (present, wrap, gift card, gift receipt, budget, mug, candle, pick out, half off, thoughtful 10단어 + 가게 점원과 엄마 선물을 고르고 포장을 부탁하는 대화)
 - 문법 48과 '비교급 -er than (~보다 더 ~해요)', 오늘의 표현 'It's the thought that counts.'

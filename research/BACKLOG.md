@@ -5,9 +5,11 @@
 ## 후보 (우선순위 순)
 | 아이디어 | 근거·출처 | 크기 | 위험 |
 |---|---|---|---|
-| 회화 듣기에서 내 역할(B) 문장 가리기 → 떠올린 뒤 탭해서 확인 | Speak 말하기 드릴 (research/2026-10-28.md), Pimsleur 기대 원리 (research/2026-11-04.md), Rosetta Stone Milestone (research/2026-11-05.md), Duolingo Falstaff 통화 (research/2026-11-12.md), Glossika '따라 한 문장≠만든 문장' 비판 (research/2026-12-03.md), Speakly LIVE 상황 '대화 다시 만들기' (research/2026-12-04.md), Langua '막히면 모국어로' 도움 → 한국어 보고 떠올리기 (research/2026-12-11.md), Babbel Everyday Conversations 한 역할 맡아 말하기 (research/2026-12-12.md), Cambly 튜터 '번역해 준 뒤 다시 영어로 말하게' (research/2026-12-20.md) | M | 낮음 |
+| 회화 듣기에서 내 역할(B) 문장 가리기 → 떠올린 뒤 탭해서 확인 | Speak 말하기 드릴 (research/2026-10-28.md), Pimsleur 기대 원리 (research/2026-11-04.md), Rosetta Stone Milestone (research/2026-11-05.md), Duolingo Falstaff 통화 (research/2026-11-12.md), Glossika '따라 한 문장≠만든 문장' 비판 (research/2026-12-03.md), Speakly LIVE 상황 '대화 다시 만들기' (research/2026-12-04.md), Langua '막히면 모국어로' 도움 → 한국어 보고 떠올리기 (research/2026-12-11.md), Babbel Everyday Conversations 한 역할 맡아 말하기 (research/2026-12-12.md), Cambly 튜터 '번역해 준 뒤 다시 영어로 말하게' (research/2026-12-20.md), Preply Scenario Practice '닥치기 전에 미리 연습' (research/2026-12-24.md) | M | 낮음 |
 | 학습 탭 '오늘의 한마디 질문' 카드 (What did you do today? 등 쉬운 질문 + 해석 + 눌러서 예시 답 2개, 저장 키 추가 없음) | Cambly 초보자 시작 질문 (research/2026-12-20.md) | M | 낮음 |
 | 말하기에서 틀린 문장을 레슨 결과 화면에 '다시 볼 문장'으로 모아 보기 (저장 키 추가 없음) | Cambly 채팅창 교정 '나중에 다시 보기' (research/2026-12-20.md) | M | 낮음 |
+| 레슨 결과 화면에 '오늘의 한 문장' (그날 문법 예문 1개 + 해석 + 듣기, 매일 단원만, 저장 키 추가 없음) | Preply Lesson Insights·italki Lesson Summary (research/2026-12-24.md) | M | 낮음 |
+| 학습 탭 '어제 배운 단어 3개' 미리 보기 카드 (누르면 듣기, 저장 키 추가 없음) | Preply Daily Exercises '지난 수업 바탕' (research/2026-12-24.md) | M | 낮음 |
 | 회화 '역할 바꾸기' (A 역할로도 연습: A 줄 가리기·A 줄 말하기, 위 'B 문장 가리기'와 같이 만들기) | Cake 역할 바꾸기 (research/2026-12-14.md) | M | 낮음 |
 | 회화 줄을 '내 문장'에 담기 (+ 버튼, 단어장에 '내 문장' 목록, 저장 키 추가) | Cake My Sentences, Speak 줄·단어 저장 (research/2026-12-14.md) | M | 낮음 |
 | 회화 화면 '소리만 듣기' 토글 (영어·해석 모두 가리고 눌러서 확인, 저장 키 추가 없음) | Duolingo 초보자 통화 자막 켜기/끄기 (research/2026-12-11.md) | M | 낮음 |
@@ -33,7 +35,7 @@
 | 오늘의 표현 따라 말하기(마이크) 버튼 | Cake 표현 말하기 (research/2026-10-29.md), VoiceTube 매일 말하기 챌린지 (research/2026-12-19.md) | M | 낮음 |
 | 회화 대화 줄의 단어를 눌러 뜻 보기·단어장에 담기 | Praktika 단어 저장 (research/2026-10-31.md), Beelinguapp 길게 눌러 뜻 보기 (research/2026-11-06.md), FluentU 누르면 뜻 나오는 자막 (research/2026-12-03.md), Praktika 레슨 중 단어 눌러 저장 (research/2026-12-18.md), VoiceTube 자막 단어 눌러 뜻·저장 (research/2026-12-19.md) | M | 낮음 |
 | 매일 단원에 '나의 시점으로 다시 보기' 요약 1~2문장 (retell 선택 필드) | LingQ Mini Stories 다시 말하기 (research/2026-11-03.md) | M | 낮음 |
-| '5분 빠른 복습' 버튼 (시간 표시, 5분 뒤 자연스럽게 끝내기) | Drops 5분 세션 (research/2026-11-03.md), Memrise Speed Review (research/2026-12-13.md), LingoDeer 5-Min Quiz (research/2026-12-17.md) |
+| '5분 빠른 복습' 버튼 (시간 표시, 5분 뒤 자연스럽게 끝내기) | Drops 5분 세션 (research/2026-11-03.md), Memrise Speed Review (research/2026-12-13.md), LingoDeer 5-Min Quiz (research/2026-12-17.md), Preply Daily Exercises '5분 안에' (research/2026-12-24.md) | M | 낮음 |
 | 단어장에 '말하기만 복습' 버튼 (약한 단어로 따라 말하기 문제만, 저장 키 추가 없음) | Memrise 목적별 복습 세션 (research/2026-12-13.md) | M | 낮음 |
 | 지난 표현으로 복습 퀴즈 (주 1회 3문제 등) | Cake 반복 퀴즈 (research/2026-10-29.md) | M | 낮음 |
 | 단어장에서 단어에 내 메모 달기 (저장 키 추가) | 말해보카 '번역 직접 수정' (research/2026-10-29.md) | M | 낮음 |
@@ -67,6 +69,7 @@
 | 주간 리그·랭킹 (혼자 쓰는 앱이라 과거 나와 경쟁 형태) | 동기 부여 | L | 중간 |
 
 ## 완료
+- 2026-12-24 (원칙) 학습자 목소리·녹음은 기기 밖으로 보내지 않고, 복습·요약은 앱에 든 콘텐츠로만 만든다. 복습은 조건 없이 언제나 열려 있게 한다 (Preply·italki 녹음 기반 요약, italki '연습이 안 생길 수 있음', research/2026-12-24.md)
 - 2026-12-21 (원칙) 서버·계정 없이 오프라인으로 도는 구조를 유지한다 — 서비스 종료로 갑자기 못 쓰게 되는 일이 없게 (BBC Learning English 공식 앱 종료, research/2026-12-21.md)
 - 2026-12-20 (원칙) 하트·에너지·시간 제한처럼 학습량을 막는 장치는 넣지 않는다 — 틀려도 끝까지 풀 수 있게 (Duolingo Energy 반발, research/2026-12-20.md)
 - 2026-12-19 (원칙) 매일 단원 이모지는 단어를 바로 떠올리게 하는 것만 고른다 (Fluent Forever '엉뚱한 그림' 불만, research/2026-12-19.md)
@@ -124,3 +127,4 @@
 | 2026-12-19 | Fluent Forever 그림 카드·minimal pair 소리 구분·음성 인식 없음·문법 설명 부족 비판, VoiceTube 이중 자막·단어 눌러 저장·매일 말하기 챌린지·서버 연결 불만 — 번역 없이 그림·소리로 익히기·영상 자막 학습 관점 (본문 접속 차단으로 검색 결과만 사용) |
 | 2026-12-20 | Duolingo 하트→에너지 제도·'완벽한 레슨에도 줄어든다' 반발·청원, Cambly 초보자 권장·튜터 지침(번역 뒤 다시 영어로·채팅창 교정·쉬운 시작 질문) — 학습량 제한 보상 구조·사람 튜터의 초보자 돕기 관점 (본문 접속 차단으로 검색 결과만 사용) |
 | 2026-12-21 | Speechling 듣기·녹음·비교 드릴·코치 피드백·'설명 없어 초보자에게 어렵다' 평, BBC Learning English 6 Minute English 구성(처음 질문→끝에 답·단어 정리)·공식 앱 종료 — 따라 말하기 피드백·목적 있는 듣기 관점 (본문 접속 차단으로 검색 결과만 사용) |
+| 2026-12-24 | Preply Lesson Insights·Daily Exercises·Scenario Practice, italki Smart Lessons(수업 요약·연습 생성 조건)·초보자 적합성·앱 불만 — 수업 뒤 정리·다음 수업까지 연습 설계 관점 (본문 접속 차단으로 검색 결과만 사용) |

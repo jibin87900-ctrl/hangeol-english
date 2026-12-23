@@ -3403,6 +3403,124 @@
           "ko": "딱 좋네요. 이걸로 할게요. 포장해 주실 수 있어요?"
         }
       ]
+    },
+    {
+      "id": "d20261224",
+      "date": "2026-12-24",
+      "name": "빵집에서 케이크 사기",
+      "roles": {
+        "A": "빵집 직원",
+        "B": "나"
+      },
+      "words": [
+        {
+          "en": "bakery",
+          "ko": "빵집",
+          "ex": "Is there a bakery near here?",
+          "exKo": "이 근처에 빵집 있어요?",
+          "emo": "🥐"
+        },
+        {
+          "en": "strawberry",
+          "ko": "딸기",
+          "ex": "I love strawberry cake.",
+          "exKo": "저는 딸기 케이크를 정말 좋아해요.",
+          "emo": "🍓"
+        },
+        {
+          "en": "slice",
+          "ko": "(한) 조각",
+          "ex": "Can I get a slice of cake?",
+          "exKo": "케이크 한 조각 주실 수 있어요?",
+          "emo": "🍰"
+        },
+        {
+          "en": "whole",
+          "ko": "통째의, 전체의",
+          "ex": "I'd like a whole cake, please.",
+          "exKo": "케이크 한 판 주세요.",
+          "emo": "🎂"
+        },
+        {
+          "en": "all out",
+          "ko": "다 떨어진, 남은 게 없는",
+          "ex": "Sorry, we're all out.",
+          "exKo": "죄송해요, 다 떨어졌어요.",
+          "emo": "🚫"
+        },
+        {
+          "en": "best seller",
+          "ko": "제일 잘 팔리는 것",
+          "ex": "This is our best seller.",
+          "exKo": "이게 저희 가게에서 제일 잘 팔려요.",
+          "emo": "⭐"
+        },
+        {
+          "en": "cookie",
+          "ko": "쿠키",
+          "ex": "These cookies are still warm.",
+          "exKo": "이 쿠키 아직 따뜻해요.",
+          "emo": "🍪"
+        },
+        {
+          "en": "order ahead",
+          "ko": "미리 주문하다",
+          "ex": "You can order ahead online.",
+          "exKo": "온라인으로 미리 주문할 수 있어요.",
+          "emo": "📝"
+        },
+        {
+          "en": "last one",
+          "ko": "마지막 하나",
+          "ex": "This is the last one.",
+          "exKo": "이게 마지막 하나예요.",
+          "emo": "☝️"
+        },
+        {
+          "en": "Christmas Eve",
+          "ko": "크리스마스이브",
+          "ex": "What are you doing on Christmas Eve?",
+          "exKo": "크리스마스이브에 뭐 해요?",
+          "emo": "🎄"
+        }
+      ],
+      "dialog": [
+        {
+          "who": "A",
+          "en": "Merry Christmas! What can I get you?",
+          "ko": "메리 크리스마스! 뭘 드릴까요?"
+        },
+        {
+          "who": "B",
+          "en": "Hi! Do you have a whole strawberry cake?",
+          "ko": "안녕하세요! 딸기 케이크 한 판 있어요?"
+        },
+        {
+          "who": "A",
+          "en": "Sorry, we're all out. It's our best seller.",
+          "ko": "죄송해요, 다 떨어졌어요. 저희 가게에서 제일 잘 팔리는 거라서요."
+        },
+        {
+          "who": "B",
+          "en": "Oh no. Which cake is the sweetest?",
+          "ko": "아이고. 어떤 케이크가 제일 달아요?"
+        },
+        {
+          "who": "A",
+          "en": "The chocolate cake. And this is the last one.",
+          "ko": "초콜릿 케이크요. 그리고 이게 마지막 하나예요."
+        },
+        {
+          "who": "B",
+          "en": "Great, I'll take it. It's for Christmas Eve.",
+          "ko": "좋아요, 그걸로 할게요. 크리스마스이브에 먹을 거예요."
+        },
+        {
+          "who": "A",
+          "en": "Good choice! Next year, try to order ahead.",
+          "ko": "잘 고르셨어요! 내년엔 미리 주문해 보세요."
+        }
+      ]
     }
   ],
   "grammar": [
@@ -4889,6 +5007,59 @@
           "k": "당신 생각이 제 생각보다 더 좋아요."
         }
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "level": "A2",
+      "t": "최상급 the -est (가장 ~해요)",
+      "s": "여럿 중에서 하나를 골라 말하기 (빵집에서 케이크 사기)",
+      "b": "<b>the + 형용사 + -est</b> = 가장(제일) ~해요<br>sweet → <b>the sweetest</b>, cheap → <b>the cheapest</b><br>This is <b>the cheapest</b> cake. = 이게 제일 싼 케이크예요.<br>-y로 끝나면 y를 i로 바꿔요: easy → <b>the easiest</b><br>긴 단어는 앞에 <b>the most</b>를 붙여요: popular → <b>the most popular</b><br>good → <b>the best</b>처럼 모양이 바뀌는 것도 있어요.",
+      "ex": [
+        [
+          "The chocolate cake is the sweetest.",
+          "초콜릿 케이크가 제일 달아요."
+        ],
+        [
+          "This is the most popular bakery in town.",
+          "여기가 동네에서 제일 인기 있는 빵집이에요."
+        ],
+        [
+          "What's the best time to visit?",
+          "언제 가는 게 제일 좋아요?"
+        ]
+      ],
+      "qz": [
+        {
+          "q": "This is the ___ cake in the store.",
+          "o": [
+            "cheapest",
+            "cheaper",
+            "cheap"
+          ],
+          "a": 0,
+          "k": "이게 가게에서 제일 싼 케이크예요."
+        },
+        {
+          "q": "It's the ___ popular cake here.",
+          "o": [
+            "most",
+            "more",
+            "much"
+          ],
+          "a": 0,
+          "k": "이게 여기서 제일 인기 있는 케이크예요."
+        },
+        {
+          "q": "Today is the ___ day of the year!",
+          "o": [
+            "best",
+            "goodest",
+            "better"
+          ],
+          "a": 0,
+          "k": "오늘이 1년 중 최고의 날이에요!"
+        }
+      ]
     }
   ],
   "expressions": [
@@ -5591,6 +5762,31 @@
         ],
         "a": 0
       }
+    },
+    {
+      "date": "2026-12-24",
+      "en": "Happy holidays!",
+      "ko": "즐거운 연휴 보내세요!",
+      "note": "12월에 가게·회사에서 누구에게나 편하게 쓰는 인사예요. 크리스마스를 지내지 않는 사람도 있어서 미국에서는 이 말을 많이 써요. 'Merry Christmas!'도 물론 자주 써요.",
+      "ex": [
+        [
+          "Thanks for coming in. Happy holidays!",
+          "와 주셔서 감사해요. 즐거운 연휴 보내세요!"
+        ],
+        [
+          "Happy holidays! See you next year.",
+          "즐거운 연휴 보내세요! 내년에 봬요."
+        ]
+      ],
+      "quiz": {
+        "q": "12월에 가게를 나서며 점원에게 '즐거운 연휴 보내세요!'라고 하려면?",
+        "o": [
+          "Happy holidays!",
+          "Happy birthday!",
+          "Have a holiday!"
+        ],
+        "a": 0
+      }
     }
   ],
   "news": [
@@ -5748,6 +5944,11 @@
       "date": "2026-12-21",
       "title": "새 단원 '선물 고르기'",
       "body": "선물, 예산, 포장하다, 반값, 교환용 영수증처럼 연말 선물을 살 때 쓰는 말을 배워요. 문법은 'This candle is cheaper than the mug.'처럼 두 가지를 견주어 '~보다 더 ~해요'라고 말하는 방법이에요."
+    },
+    {
+      "date": "2026-12-24",
+      "title": "새 단원 '빵집에서 케이크 사기'",
+      "body": "딸기, 한 조각, 다 떨어졌어요, 미리 주문하다처럼 빵집에서 케이크를 살 때 쓰는 말을 배워요. 문법은 'Which cake is the sweetest?'처럼 여럿 중에서 '제일 ~해요'라고 말하는 방법이에요. 즐거운 크리스마스이브 보내세요!"
     }
   ]
 }
