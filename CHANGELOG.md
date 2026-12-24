@@ -1,5 +1,12 @@
 # 변경 기록
 
+## 2026-12-25
+- 새 단원 '잃어버린 물건 찾기' (wallet, lost and found, phone case, look everywhere, describe, pocket, turn in, earphones, charger, belong to 10단어 + 기차역 분실물 센터에서 지갑을 찾는 대화)
+- 문법 50과 '과거진행형 was/were + -ing (그때 ~하고 있었어요)', 오늘의 표현 'What a relief!'
+- 기능 변경 없음 (S·낮은 위험 후보가 아직 앞선 M 작업에 묶여 있어 콘텐츠만 추가)
+- 다듬기: 최근 3일(버스 타기·선물 고르기·빵집에서 케이크 사기) 다시 확인, 고칠 곳 없음
+- 리서치: 링글 수업 뒤 분석·복습 자료, Ling 레슨 끝 대화·초보자 평 (`research/2026-12-25.md`)
+
 ## 2026-12-24
 - 새 단원 '빵집에서 케이크 사기' (bakery, strawberry, slice, whole, all out, best seller, cookie, order ahead, last one, Christmas Eve 10단어 + 크리스마스이브에 빵집에서 케이크를 고르는 대화)
 - 문법 49과 '최상급 the -est (가장 ~해요)', 오늘의 표현 'Happy holidays!'

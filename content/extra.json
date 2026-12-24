@@ -3521,6 +3521,129 @@
           "ko": "잘 고르셨어요! 내년엔 미리 주문해 보세요."
         }
       ]
+    },
+    {
+      "id": "d20261225",
+      "date": "2026-12-25",
+      "name": "잃어버린 물건 찾기",
+      "roles": {
+        "A": "분실물 센터 직원",
+        "B": "나"
+      },
+      "words": [
+        {
+          "en": "wallet",
+          "ko": "지갑",
+          "ex": "I can't find my wallet.",
+          "exKo": "제 지갑을 못 찾겠어요.",
+          "emo": "👛"
+        },
+        {
+          "en": "lost and found",
+          "ko": "분실물 센터",
+          "ex": "Where is the lost and found?",
+          "exKo": "분실물 센터가 어디예요?",
+          "emo": "📦"
+        },
+        {
+          "en": "phone case",
+          "ko": "휴대폰 케이스",
+          "ex": "Is this your phone case?",
+          "exKo": "이거 당신 휴대폰 케이스예요?",
+          "emo": "📱"
+        },
+        {
+          "en": "look everywhere",
+          "ko": "여기저기 다 찾아보다",
+          "ex": "I looked everywhere for my keys.",
+          "exKo": "열쇠를 찾으려고 여기저기 다 찾아봤어요.",
+          "emo": "🔍"
+        },
+        {
+          "en": "describe",
+          "ko": "(모양을) 설명하다",
+          "ex": "Can you describe your bag?",
+          "exKo": "가방이 어떻게 생겼는지 설명해 주실래요?",
+          "emo": "🗣️"
+        },
+        {
+          "en": "pocket",
+          "ko": "주머니",
+          "ex": "It was in my coat pocket.",
+          "exKo": "그건 제 코트 주머니에 있었어요.",
+          "emo": "👖"
+        },
+        {
+          "en": "turn in",
+          "ko": "(주운 물건을) 갖다주다, 맡기다",
+          "ex": "Someone turned in a black umbrella.",
+          "exKo": "누가 검은 우산을 갖다줬어요.",
+          "emo": "🙋"
+        },
+        {
+          "en": "earphones",
+          "ko": "이어폰",
+          "ex": "I left my earphones on the train.",
+          "exKo": "기차에 이어폰을 두고 내렸어요.",
+          "emo": "🎧"
+        },
+        {
+          "en": "charger",
+          "ko": "충전기",
+          "ex": "Can I borrow your charger?",
+          "exKo": "충전기 좀 빌려도 돼요?",
+          "emo": "🔌"
+        },
+        {
+          "en": "belong to",
+          "ko": "~의 것이다",
+          "ex": "Does this belong to you?",
+          "exKo": "이거 당신 거예요?",
+          "emo": "🏷️"
+        }
+      ],
+      "dialog": [
+        {
+          "who": "B",
+          "en": "Excuse me. Is this the lost and found?",
+          "ko": "실례합니다. 여기가 분실물 센터예요?"
+        },
+        {
+          "who": "A",
+          "en": "Yes, it is. Did you lose something?",
+          "ko": "네, 맞아요. 뭘 잃어버리셨어요?"
+        },
+        {
+          "who": "B",
+          "en": "My wallet is missing. I looked everywhere.",
+          "ko": "제 지갑이 없어졌어요. 여기저기 다 찾아봤어요."
+        },
+        {
+          "who": "A",
+          "en": "Okay. Can you describe it?",
+          "ko": "알겠어요. 어떻게 생겼는지 설명해 주실래요?"
+        },
+        {
+          "who": "B",
+          "en": "It's small and brown. It was in my pocket.",
+          "ko": "작고 갈색이에요. 제 주머니에 있었어요."
+        },
+        {
+          "who": "A",
+          "en": "What were you doing when you lost it?",
+          "ko": "잃어버렸을 때 뭐 하고 있었어요?"
+        },
+        {
+          "who": "B",
+          "en": "I was waiting for the train on Platform 2.",
+          "ko": "2번 승강장에서 기차를 기다리고 있었어요."
+        },
+        {
+          "who": "A",
+          "en": "Good news! Someone turned in a brown wallet.",
+          "ko": "좋은 소식이에요! 누가 갈색 지갑을 갖다줬어요."
+        }
+      ]
     }
   ],
   "grammar": [
@@ -5060,6 +5183,59 @@
           "k": "오늘이 1년 중 최고의 날이에요!"
         }
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "level": "A2",
+      "t": "과거진행형 was/were + -ing (그때 ~하고 있었어요)",
+      "s": "어떤 일이 생겼을 때 하던 일 말하기 (잃어버린 물건 찾기)",
+      "b": "<b>was / were + 동사-ing</b> = (그때) ~하고 있었어요<br>I <b>was sitting</b> on the bus. = 저는 버스에 앉아 있었어요.<br>I·he·she·it은 <b>was</b>, you·we·they는 <b>were</b>를 써요.<br>짧게 일어난 일과 같이 쓰면 '그 일이 생겼을 때 하던 일'이에요: I <b>was reading</b> when my phone rang.<br>질문은 was/were를 앞으로: <b>What were you doing?</b> = 뭐 하고 있었어요?",
+      "ex": [
+        [
+          "I was sitting by the window.",
+          "저는 창가에 앉아 있었어요."
+        ],
+        [
+          "We were eating lunch at noon.",
+          "우리는 12시에 점심을 먹고 있었어요."
+        ],
+        [
+          "What were you doing at that time?",
+          "그때 뭐 하고 있었어요?"
+        ]
+      ],
+      "qz": [
+        {
+          "q": "Yesterday at three, I ___ reading on the bus.",
+          "o": [
+            "was",
+            "were",
+            "is"
+          ],
+          "a": 0,
+          "k": "어제 3시에 저는 버스에서 책을 읽고 있었어요."
+        },
+        {
+          "q": "They ___ waiting for the train at that time.",
+          "o": [
+            "were",
+            "was",
+            "is"
+          ],
+          "a": 0,
+          "k": "그때 그 사람들은 기차를 기다리고 있었어요."
+        },
+        {
+          "q": "What ___ you doing last night?",
+          "o": [
+            "were",
+            "did",
+            "are"
+          ],
+          "a": 0,
+          "k": "어젯밤에 뭐 하고 있었어요?"
+        }
+      ]
     }
   ],
   "expressions": [
@@ -5787,6 +5963,31 @@
         ],
         "a": 0
       }
+    },
+    {
+      "date": "2026-12-25",
+      "en": "What a relief!",
+      "ko": "정말 다행이에요!",
+      "note": "걱정하던 일이 잘 풀려서 마음이 놓일 때 써요. 잃어버린 물건을 찾았을 때, 시험 결과가 괜찮을 때 딱 좋아요.",
+      "ex": [
+        [
+          "You found my wallet? What a relief!",
+          "제 지갑을 찾았다고요? 정말 다행이에요!"
+        ],
+        [
+          "What a relief! The test was easy.",
+          "정말 다행이에요! 시험이 쉬웠어요."
+        ]
+      ],
+      "quiz": {
+        "q": "잃어버린 휴대폰을 찾아서 마음이 놓일 때 하는 말은?",
+        "o": [
+          "What a relief!",
+          "What a pity!",
+          "What a surprise party!"
+        ],
+        "a": 0
+      }
     }
   ],
   "news": [
@@ -5949,6 +6150,11 @@
       "date": "2026-12-24",
       "title": "새 단원 '빵집에서 케이크 사기'",
       "body": "딸기, 한 조각, 다 떨어졌어요, 미리 주문하다처럼 빵집에서 케이크를 살 때 쓰는 말을 배워요. 문법은 'Which cake is the sweetest?'처럼 여럿 중에서 '제일 ~해요'라고 말하는 방법이에요. 즐거운 크리스마스이브 보내세요!"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "새 단원 '잃어버린 물건 찾기'",
+      "body": "지갑, 분실물 센터, 없어진, 주머니, 갖다주다처럼 물건을 잃어버렸을 때 쓰는 말을 배워요. 문법은 'I was waiting for the train.'처럼 '그때 ~하고 있었어요'라고 말하는 방법이에요. 메리 크리스마스!"
     }
   ]
 }
